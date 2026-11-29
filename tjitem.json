@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T14:23:37.911Z",
+  "last_updated": "2026-11-29T15:37:00.280Z",
   "categories": {
     "Beverage": {
       "going_fast": [
@@ -54,10 +54,10 @@
       ],
       "popular": [
         {
-          "name": "Winter Wassail Punch",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m301/55354.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/winter-wassail-punch-055354",
-          "price": "4.99"
+          "name": "Cold Brew Coffee",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m301/80233.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/cold-brew-coffee-080233",
+          "price": "3.49"
         },
         {
           "name": "Drinking Chocolate",
@@ -72,34 +72,34 @@
           "price": "2.79"
         },
         {
+          "name": "Matcha Green Tea Latte Mix",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m304/52512.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/matcha-green-tea-latte-mix-052512",
+          "price": "4.99"
+        },
+        {
+          "name": "London Fog Tea Drink Concentrate",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m304/85005.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/london-fog-tea-drink-concentrate-085005",
+          "price": "2.99"
+        },
+        {
+          "name": "Winter Wassail Punch",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m301/55354.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/winter-wassail-punch-055354",
+          "price": "4.99"
+        },
+        {
           "name": "Organic Pomegranate Twist Drink Mixer",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m301/84839.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/organic-pomegranate-twist-drink-mixer-084839",
           "price": "3.99"
         },
         {
-          "name": "Sparkling Apple Elderflower Juice Beverage",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m301/84792.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/sparkling-apple-elderflower-juice-beverage-084792",
-          "price": "3.99"
-        },
-        {
-          "name": "Everything But The Bartender Peppermint Coffee Cream Cocktail",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m306/liquor/83137.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/everything-but-the-bartender-peppermint-coffee-cream-cocktail-183137",
-          "price": "9.99"
-        },
-        {
-          "name": "Cold Brew Coffee",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m301/80233.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/cold-brew-coffee-080233",
-          "price": "3.49"
-        },
-        {
-          "name": "Espresso Martini",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m306/liquor/79525.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/espresso-martini-079525",
-          "price": "9.99"
+          "name": "Organic Hot Cocoa Mix",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m304/50256.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/organic-hot-cocoa-mix-050256",
+          "price": "4.29"
         }
       ],
       "whats_new": [
@@ -510,34 +510,28 @@
       ],
       "popular": [
         {
+          "name": "Duchess Potatoes",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20602/84764.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/duchess-potatoes-084764",
+          "price": "2.49"
+        },
+        {
           "name": "Chocolat Glacé Frozen Dessert",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20604/84783.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/chocolat-glace-frozen-dessert-084783",
           "price": "3.99"
         },
         {
-          "name": "Chili & Lime Flavored Rolled Corn Tortilla Chips",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21001/61420.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/chili-lime-flavored-rolled-corn-tortilla-chips-061420",
-          "price": "2.99"
+          "name": "Vietnamese Pho",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20901/81875.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/vietnamese-pho-081875",
+          "price": "3.99"
         },
         {
-          "name": "Turkey & Stuffing En Croute",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20602/85033.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/turkey-stuffing-en-croute-085033",
-          "price": "16.99"
-        },
-        {
-          "name": "Jingle Jangle",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/51324.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/jingle-jangle-051324",
-          "price": "9.99"
-        },
-        {
-          "name": "A Pretty Big Dark Chocolate Peanut Butter Cup",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/85272.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/a-pretty-big-dark-chocolate-peanut-butter-cup-085272",
-          "price": "2.99"
+          "name": "Mini Bag of Grocery Gummy Candy",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/85095.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/mini-bag-of-grocery-gummy-candy-085095",
+          "price": "3.99"
         },
         {
           "name": "Holiday Joe-Joe's",
@@ -546,16 +540,22 @@
           "price": "7.99"
         },
         {
-          "name": "Duchess Potatoes",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20602/84764.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/duchess-potatoes-084764",
-          "price": "2.49"
+          "name": "Sweet Potato Chips",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21001/85931.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/sweet-potato-chips-085931",
+          "price": "2.99"
         },
         {
-          "name": "Mini Bag of Grocery Gummy Candy",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/85095.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/mini-bag-of-grocery-gummy-candy-085095",
-          "price": "3.99"
+          "name": "Tiramisu Ravioli",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20503/84786.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/tiramisu-ravioli-084786",
+          "price": "4.49"
+        },
+        {
+          "name": "A Pretty Big Dark Chocolate Peanut Butter Cup",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/85272.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/a-pretty-big-dark-chocolate-peanut-butter-cup-085272",
+          "price": "2.99"
         }
       ],
       "whats_new": [
