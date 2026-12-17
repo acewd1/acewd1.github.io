@@ -2,7 +2,7 @@
 
 > DNNR Tech is a technology company based in San Jose, California (Silicon Valley). It builds AI-powered consumer apps for iOS and Android and provides startup consulting: AI product and MVP development, mobile app development, and AI integration advisory. Motto: "Daily Needs, Naturally Refined."
 
-Contact: hello@dnnr.us or the form at https://dnnr.us/contact. All apps are free on the App Store and Google Play.
+Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s store listing for availability and optional purchases.
 
 ## Company
 
@@ -32,96 +32,206 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. All apps are free
   - Q: Can you help reduce our AI costs? A: Yes. We review model choices, prompts, caching, and architecture to lower cost and latency while keeping quality.
   - Q: How do you make AI features reliable? A: With evaluation sets built from real inputs, guardrails, fallbacks, and monitoring once the feature is live.
 
-## Apps (free; iOS and Android unless noted)
+## Apps (iOS and Android unless noted)
 
 - [TJ Near & Hot](https://dnnr.us/apps/tj-near-hot): The Trader Joe's finds shoppers love, at the store near you. AI: An AI discovery engine: vector-embedding semantic search understands what shoppers mean, while LLM-powered trust & safety moderates community posts and photos.
+  - [한국어](https://dnnr.us/ko/apps/tj-near-hot): 트레이더 조 매장과 인기 상품 찾기
+  - 근처 트레이더 조 매장을 찾고 다른 쇼핑객이 추천한 상품으로 장보기 목록을 만드세요.
+  - Q: How do I find popular Trader Joe’s products? A: Browse community picks, reviews and recipes in TJ Near & Hot, then save items to a shopping list.
+  - Q: Is this an official Trader Joe’s app? A: No. TJ Near & Hot is an independent community guide. Check local availability with the store.
+  - Q: 트레이더 조에서 뭘 사면 좋을까요? A: 다른 이용자의 추천 상품과 후기, 레시피를 둘러보고 사고 싶은 상품을 장보기 목록에 담으세요.
+  - Q: 매장에 실제로 재고가 있나요? A: 독립 커뮤니티의 추천 목록입니다. 방문 전 매장에 재고를 확인하세요.
   - TJ Near & Hot helps Trader Joe's shoppers find a store nearby, see the grocery finds the community is buzzing about, and build a shopping list. Shoppers swap picks, reviews, and recipes with other fans. It is an independent app and is not affiliated with Trader Joe's.
   - Highlights: Live community favorites; Store finder and shopping lists; AI-powered product search.
   - App Store: https://apps.apple.com/app/id6744344637
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.tjnearhot
 - [What to Eat](https://dnnr.us/apps/what-to-eat): Point your camera at any menu and see what every dish really is. AI: Multimodal vision-language AI reads a photo of a menu in any language, identifies every dish, and explains it with real photos in seconds.
+  - [한국어](https://dnnr.us/ko/apps/what-to-eat): 사진으로 해외 식당 메뉴 번역하기
+  - 외국어 메뉴판을 찍으면 요리 설명과 음식 사진을 함께 볼 수 있어요.
+  - Q: How do I translate a restaurant menu from a photo? A: Take a photo of the menu in What to Eat. It identifies dishes and explains them in your language.
+  - Q: Can I see what a dish looks like before ordering? A: Yes. Use the dish photos as a visual guide. The restaurant’s own presentation may differ.
+  - Q: 외국어 메뉴판은 어떻게 읽나요? A: What to Eat으로 메뉴판을 촬영하세요. 사진에서 메뉴를 찾아 선택한 언어로 설명해 줍니다.
+  - Q: 주문 전에 음식 모양을 볼 수 있나요? A: 요리별 참고 사진을 볼 수 있어요. 실제 식당에서 나오는 음식과는 다를 수 있습니다.
   - What to Eat turns one photo of a foreign restaurant menu into something you can order from. It finds the dishes on the menu, explains them in your language, and shows real photos so you know what's coming.
   - Highlights: Menu recognition from a single photo; Dishes explained in your language; Real photos of each dish.
   - App Store: https://apps.apple.com/app/id6738074847
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.what2eat
-- [AutoMiles](https://dnnr.us/apps/automiles): Every drive logged automatically. No monthly cap, no paywall. AI: Context-aware trip intelligence detects every drive in the background and infers its purpose from your routes and tagged places, so the mileage log writes itself.
-  - AutoMiles automatically detects and logs every drive for mileage tracking, with no monthly cap, subscription, or paywall. Your trips stay on your device.
+- [AutoMiles](https://dnnr.us/apps/automiles): Track mileage automatically and keep driving expenses together. AI: Context-aware trip intelligence detects every drive in the background and infers its purpose from your routes and tagged places, so the mileage log writes itself.
+  - [한국어](https://dnnr.us/ko/apps/automiles): 자동 주행 기록과 차량 경비 관리
+  - 차를 탈 때마다 주행 거리를 자동으로 기록하고 영수증과 지출을 정리하세요.
+  - Q: Do I need to start a mileage timer for each drive? A: AutoMiles detects drives in the background and records mileage automatically once tracking is set up.
+  - Q: Can I track expenses alongside mileage? A: Yes. Keep receipts and driving expenses with your trip records in AutoMiles.
+  - Q: Does mileage tracking require a subscription? A: Mileage tracking is free. An optional subscription removes ads.
+  - Q: 운전할 때마다 시작 버튼을 눌러야 하나요? A: 처음에 주행 감지를 설정하면 AutoMiles가 백그라운드에서 운전을 감지해 거리를 기록합니다.
+  - Q: 주행 거리와 차량 비용을 함께 관리할 수 있나요? A: 주행 기록과 함께 영수증과 차량 관련 지출을 정리할 수 있어요.
+  - Q: 주행 기록에 구독이 필요한가요? A: 기본 주행 기록은 무료입니다. 광고 제거는 선택 구독입니다.
+  - AutoMiles detects drives in the background and keeps mileage records on your device. You can track trips for free and optionally subscribe to remove ads.
   - Highlights: Automatic drive detection; Unlimited trips, free; Receipts and expenses.
   - App Store: https://apps.apple.com/app/id6757247618
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.triptracker
 - [StampRescue](https://dnnr.us/apps/stamprescue): National park stamps nearby, and a park journal that fills itself. AI: Privacy-first, on-device intelligence mines the location and time data in your photo library to reconstruct every park you've visited, with no uploads, and connects travelers through a location-based community.
+  - [한국어](https://dnnr.us/ko/apps/stamprescue): 미국 국립공원 스탬프 위치 찾기
+  - 주변 국립공원과 스탬프를 찍을 곳을 찾고 여행 사진으로 방문 기록을 남겨 보세요.
+  - Q: Where can I get a national park passport stamp? A: StampRescue shows nearby stamp stations, parks and monuments so you can plan a stop.
+  - Q: Can I add past park visits from photos? A: Yes. StampRescue scans photos on your phone to match past visits to parks.
+  - Q: 국립공원 스탬프는 어디에서 찍나요? A: 주변 공원과 기념지의 스탬프 위치를 지도에서 찾아 방문 경로를 정할 수 있어요.
+  - Q: 예전에 간 공원도 기록할 수 있나요? A: 휴대폰에서 여행 사진을 분석해 사진과 일치하는 공원을 찾아 줍니다.
   - StampRescue finds national parks, monuments, and passport stamp stations near you, and turns the photos you already took into a record of every park you've visited.
   - Highlights: Nearby stamp stations; Park history from your photos, on device; Trip planning.
   - App Store: https://apps.apple.com/app/id6775184084
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.npstamps
 - [Golf Passport](https://dnnr.us/apps/golf-passport): Find courses anywhere and let your rounds log themselves. AI: Privacy-first, on-device intelligence reconstructs every course you've played from the location data in your photos, with no uploads, and connects golfers through a course-by-course community.
+  - [한국어](https://dnnr.us/ko/apps/golf-passport): 골프장 검색과 라운드 기록
+  - 가까운 골프장을 찾고 사진으로 지난 라운드의 코스를 모아 보세요.
+  - Q: How can I map golf courses I’ve played? A: Golf Passport matches photos on your device to golf courses and builds a record of your rounds.
+  - Q: Can I look for courses on a trip abroad? A: Yes. Search the course map at your destination to find nearby places to play.
+  - Q: 지금까지 가 본 골프장을 어떻게 모아 보나요? A: 기기에서 사진과 일치하는 골프장을 찾아 지난 라운드 기록으로 정리합니다.
+  - Q: 해외 여행지의 골프장도 찾을 수 있나요? A: 목적지 주변으로 지도를 이동해 등록된 골프장을 살펴보세요.
   - Golf Passport finds golf courses almost anywhere in the world and turns the photos you already took into a record of every course you've played.
   - Highlights: Course finder, worldwide; Rounds logged from your photos, on device; Community leaderboards.
   - App Store: https://apps.apple.com/app/id6794523868
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.golfpassport
 - [Charge&Grab](https://dnnr.us/apps/charge-and-grab): See the food, coffee, and restrooms near each Supercharger. AI: An AI data pipeline aggregates and structures live place data around every Supercharger, turning scattered listings into instant, walkable recommendations.
+  - [한국어](https://dnnr.us/ko/apps/charge-and-grab): 슈퍼차저 근처 식당과 화장실 찾기
+  - 이동 경로에 있는 충전소를 찾고 걸어서 갈 수 있는 카페와 편의시설을 확인하세요.
+  - Q: Which Superchargers have food within walking distance? A: Charge&Grab shows nearby food, coffee, groceries and restrooms for charging stops along your route.
+  - Q: Can I keep a charging stop for the return trip? A: Save a charger in Charge&Grab so you can find it again on your way back.
+  - Q: 충전하는 동안 걸어서 식사할 곳이 있을까요? A: 충전소 주변 식당과 카페, 식료품점, 화장실을 함께 확인할 수 있어요.
+  - Q: 돌아오는 길에 같은 충전소를 이용하려면요? A: 마음에 든 충전소를 저장하면 다음에 다시 찾기 쉽습니다.
   - Charge&Grab finds Superchargers near you or along your route and shows which ones have food, coffee, groceries, and restrooms within an easy walk.
   - Highlights: Chargers near you or on your route; Food and coffee within walking distance; Saved chargers.
   - App Store: https://apps.apple.com/app/id6775188817
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.evchargerfinder
-- [Swing Like Pro](https://dnnr.us/apps/swing-like-pro): Compare your golf swing side by side with the pros. AI: On-device computer vision tracks body pose frame by frame and compares your swing with a pro's in 3D, with no sensors and no uploads.
-  - Swing Like Pro turns a phone video of your golf swing into a side-by-side lesson with a pro, including a 3D view you can rotate. Your video is analyzed privately on your device.
-  - Highlights: Side-by-side pro comparison; 3D swing view; On-device analysis.
+- [Swing Like Pro](https://dnnr.us/apps/swing-like-pro): Compare your golf swing side by side with the pros. AI: Your phone tracks body positions frame by frame without a wearable sensor or video upload.
+  - [한국어](https://dnnr.us/ko/apps/swing-like-pro): 프로와 내 골프 스윙 비교하기
+  - 내 스윙과 프로의 스윙을 나란히 놓고 동작이 달라지는 순간을 프레임별로 확인하세요.
+  - Q: How do I compare my golf swing with a pro’s? A: Use a phone video in Swing Like Pro. Watch both swings side by side and compare body positions frame by frame.
+  - Q: Do I need to wear a swing sensor? A: No. Swing Like Pro tracks body positions from video on your phone without a wearable sensor.
+  - Q: 프로와 내 스윙의 차이를 어떻게 확인하나요? A: 휴대폰으로 찍은 내 스윙을 프로 영상과 나란히 놓고 같은 구간의 자세를 한 프레임씩 비교하세요.
+  - Q: 별도 센서가 필요한가요? A: 휴대폰에서 영상 속 자세를 분석하므로 몸에 센서를 달 필요가 없어요.
+  - Swing Like Pro puts your phone video next to a professional golfer’s swing. Compare your positions at each stage, from setup to follow-through.
+  - Highlights: Side-by-side comparison with a pro; Frame-by-frame pose analysis; Optional 3D view.
   - App Store: https://apps.apple.com/app/id1668952053
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.swing_like_pro
 - [Time Zone Alarm](https://dnnr.us/apps/time-zone-alarm): Set an alarm on another city's clock. No mental math. AI: Natural-language AI turns a casual phrase into the right city and time zone, powering alarms that follow any clock in the world.
+  - [한국어](https://dnnr.us/ko/apps/time-zone-alarm): 해외 도시 시간에 맞춰 알람 설정하기
+  - 도시와 현지 시각을 선택하면 내가 있는 곳의 시각과 나란히 확인할 수 있어요.
+  - Q: How do I set an alarm for 9 a.m. in another country? A: Select the destination city and set 9 a.m. on its clock. Time Zone Alarm handles the conversion.
+  - Q: Can I check when the alarm will ring here? A: Yes. The app displays the city’s time alongside your local time.
+  - Q: 뉴욕 오전 9시에 알람을 울리려면요? A: 도시를 뉴욕으로 선택하고 오전 9시를 지정하세요. 시차는 앱이 계산합니다.
+  - Q: 내가 있는 곳에서는 몇 시인지 볼 수 있나요? A: 선택한 도시의 시각과 내 지역 시각이 함께 표시됩니다.
   - Time Zone Alarm sets alarms on another city's clock. Pick the city and the time there, and your phone rings at the right moment where you are.
   - Highlights: Alarms pegged to any time zone; Both times side by side; Natural-language city search.
   - App Store: https://apps.apple.com/app/id6746064943
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.timezonealarm
 - [BapMap](https://dnnr.us/apps/bapmap): Know exactly what to order at Korean restaurants. AI: Multilingual LLMs translate and moderate community content across four languages, turning a local food guide into a global one.
+  - [한국어](https://dnnr.us/ko/apps/bapmap): 미국 한식당과 대표 메뉴 찾기
+  - 미국 주요 도시의 한식당을 둘러보고 식당별 추천 요리와 주문 요령을 알아보세요.
+  - Q: What should I order at a Korean restaurant? A: Look up the restaurant in BapMap to see signature dishes and practical ordering tips.
+  - Q: Where does BapMap cover Korean restaurants? A: BapMap curates restaurants in major US metro areas. Coverage varies by city.
+  - Q: 처음 가는 한식당에서 뭘 주문하면 좋을까요? A: 식당별 대표 메뉴와 주문 요령을 먼저 살펴보세요.
+  - Q: 어느 지역의 한식당을 찾을 수 있나요? A: 미국 주요 대도시권을 중심으로 소개하며 도시별로 등록된 식당 수가 다릅니다.
   - BapMap helps you decide what to order at Korean restaurants, with curated restaurants, signature dishes, and practical ordering tips across major U.S. metro areas.
   - Highlights: Curated Korean restaurants; Signature dishes and ordering tips; Community posts translated by AI.
   - App Store: https://apps.apple.com/app/id6765604729
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.bapmap
 - [Wagyu Beef Finder](https://dnnr.us/apps/wagyu-beef-finder): Find stores and butchers that carry wagyu near you. AI: An AI data pipeline gathers and normalizes retailer data nationwide, turning a hard-to-find product into a searchable map.
+  - [한국어](https://dnnr.us/ko/apps/wagyu-beef-finder): 근처 와규 판매점 찾기
+  - 와규를 취급할 수 있는 정육점과 마트를 가까운 곳부터 확인하세요.
+  - Q: Where can I buy wagyu beef near me? A: Wagyu Beef Finder lists nearby butchers and specialty markets by distance and shows directions.
+  - Q: Does a map listing guarantee wagyu is in stock? A: No. Call the store before traveling to confirm the cut and quantity you need.
+  - Q: 와규를 파는 정육점을 어디서 찾나요? A: 지도나 거리순 목록에서 가까운 매장을 선택해 가는 길을 확인할 수 있어요.
+  - Q: 지도에 나오면 오늘 구매할 수 있나요? A: 재고는 바뀔 수 있으니 방문 전에 전화로 원하는 부위와 수량을 확인하세요.
   - Wagyu Beef Finder helps you find stores, butchers, and specialty markets near you that may carry wagyu beef, with a map and a distance-sorted list.
   - Highlights: Map of wagyu-listed stores; Distance-sorted store list; Directions and call-ahead.
   - App Store: https://apps.apple.com/app/id6758656883
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.costco_finder
 - [Secret Menu for Super Duper](https://dnnr.us/apps/secret-menu-super-duper): A fan-made guide to favorites and off-menu burger combos. AI: LLM-powered trust & safety automatically reviews every fan submission and comment, keeping a user-generated menu helpful and clean.
+  - [한국어](https://dnnr.us/ko/apps/secret-menu-super-duper): 슈퍼두퍼 버거 조합과 주문 팁
+  - 팬들이 추천한 버거 조합을 살펴보고 나만의 조합도 공유하세요.
+  - Q: How can I try a different Super Duper burger combination? A: Browse fan favorites and ordering tips, then ask the restaurant which changes are available.
+  - Q: Is this the official Super Duper menu? A: No. It is an independent fan guide. Individual restaurants may not offer every combination.
+  - Q: 평소와 다른 버거 조합을 먹고 싶어요. A: 팬 추천 조합과 주문 팁을 보고 변경 가능한 재료를 매장에 물어보세요.
+  - Q: 공식 메뉴에 있는 조합인가요? A: 팬들이 만든 비공식 안내서입니다. 매장에 따라 주문할 수 없는 조합도 있어요.
   - Secret Menu for Super Duper is an unofficial fan-made guide to menu favorites and off-menu inspired burger combinations, where fans can share their own combos. It is not affiliated with Super Duper Burgers.
   - Highlights: Fan-favorite combos; Share your own secret combo; Ordering tips.
   - App Store: https://apps.apple.com/app/id6749433235
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.superduperpicks
 - [Snap & Shake](https://dnnr.us/apps/snap-and-shake): Snap your ingredients and get a cocktail you can make tonight. AI: Multimodal AI recognizes bottles and ingredients from a single photo and generates cocktail recipes tailored to what you have.
+  - [한국어](https://dnnr.us/ko/apps/snap-and-shake): 집에 있는 재료로 칵테일 만들기
+  - 술과 재료를 촬영하고 지금 만들 수 있는 칵테일 레시피를 찾아보세요.
+  - Q: What cocktails can I make with the bottles I have? A: Photograph the bottles and ingredients in Snap & Shake to get recipe ideas based on what it recognizes.
+  - Q: How do I follow a suggested recipe? A: Open a recipe to see the steps for mixing the drink at home.
+  - Q: 가진 술로 어떤 칵테일을 만들 수 있나요? A: 술병과 재료를 함께 찍으면 인식한 재료에 맞춰 레시피를 제안합니다.
+  - Q: 만드는 순서도 알려 주나요? A: 추천 레시피를 열면 재료를 섞는 순서를 단계별로 볼 수 있어요.
   - Snap & Shake turns a photo of the bottles and ingredients you have into cocktail recipes you can make at home.
   - Highlights: Ingredient recognition from a photo; Step-by-step recipes; Ideas from what you already have.
   - App Store: https://apps.apple.com/app/id6745154638
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.snapshake
 - [Targeted Resume AI](https://dnnr.us/apps/targeted-resume-ai): Tailor your resume to each job post in minutes. AI: Generative AI parses any job post, as text, a link, or a screenshot, and rewrites your resume to match what the employer is looking for.
+  - [한국어](https://dnnr.us/ko/apps/targeted-resume-ai): 채용 공고에 맞춰 이력서 다듬기
+  - 채용 공고의 요구 사항을 파악하고 관련 경험이 잘 드러나도록 이력서를 정리하세요.
+  - Q: How can I tailor my resume to a job description? A: Targeted Resume AI identifies what the role calls for and helps you highlight relevant experience. Review the wording for accuracy.
+  - Q: Can I use a screenshot of the job listing? A: Yes. Add a screenshot, paste the job text or provide a link.
+  - Q: 공고에 맞춰 이력서를 어떻게 고치나요? A: 공고에서 요구하는 역량을 확인하고 관련 경험을 강조하세요. 완성된 문장이 실제 경력과 맞는지 확인하세요.
+  - Q: 채용 공고를 캡처해서 넣어도 되나요? A: 스크린샷과 공고 본문, 링크를 사용할 수 있어요.
   - Targeted Resume AI reads a job post, understands what the employer is looking for, and helps tailor your resume to match.
   - Highlights: Tailored to each job post; Paste text, a link, or a screenshot; Resume saved on your device.
   - App Store: https://apps.apple.com/app/id6744045802
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.targeted_resume
 - [Academic CV AI](https://dnnr.us/apps/academic-cv-ai): Tailor your CV and statement for every grad program. AI: Search-grounded generative AI researches each graduate program on the web and tailors your CV and statement of purpose to it.
+  - [한국어](https://dnnr.us/ko/apps/academic-cv-ai): 대학원 지원용 CV와 학업계획서 준비
+  - 석사와 박사 과정별로 연구 경험과 지원 동기가 잘 드러나도록 지원 서류를 정리하세요.
+  - Q: How do I adapt an academic CV for different programs? A: Academic CV AI helps you research each program and select relevant academic experience for your CV.
+  - Q: Can I work on a statement of purpose too? A: Yes. Draft your statement alongside the CV and check it against the program’s own instructions.
+  - Q: 지원하는 대학원마다 CV를 다르게 쓰려면요? A: 과정별 정보를 찾아보고 연구 분야와 관련 있는 학업 및 연구 경험을 골라 정리하세요.
+  - Q: 학업계획서 작성도 도와주나요? A: CV와 함께 학업계획서 초안을 다듬을 수 있어요. 제출 전 학교별 작성 지침을 확인하세요.
   - Academic CV AI helps graduate school applicants tailor their CV and statement of purpose to each master's or PhD program.
   - Highlights: Tailored to each program; CV and statement of purpose; Program research with web search.
   - App Store: https://apps.apple.com/app/id6745057918
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.targetedcv
 - [Wanderlit](https://dnnr.us/apps/wanderlit): A glowing map of everywhere you've been, drawn from your photos. AI: Privacy-first, on-device intelligence reads the location and time data in your photo library and reconstructs your travel history across 29,000+ cities, with no uploads and no account.
+  - [한국어](https://dnnr.us/ko/apps/wanderlit): 여행 사진으로 세계지도 만들기
+  - 휴대폰 사진에서 방문 도시를 찾아 세계지도에 표시하고 연도별 여행을 돌아보세요.
+  - Q: Can I make a travel map without entering each city? A: Wanderlit matches photos on your phone to cities and lights them up on a world map.
+  - Q: Do I need to upload my travel photos? A: No. Wanderlit processes photos on your device without an account.
+  - Q: 여행지를 일일이 입력해야 하나요? A: 사진을 분석해 일치하는 도시를 세계지도에 표시해 줍니다.
+  - Q: 여행 사진을 서버에 올려야 하나요? A: 가입 없이 기기 안에서 사진을 분석합니다.
   - Wanderlit turns the photos already on your phone into a glowing world map of everywhere you've traveled. One scan lights up every matching city among 29,000+ worldwide, with travel stats, badges, a yearly recap, and a cinematic replay of your journeys. No account, and your photos never leave your device.
   - Highlights: 29,000+ cities lit from your photo library, on device; Travel stats, badges, and yearly recaps; Replay your journeys as a video.
   - App Store: https://apps.apple.com/app/id6806763975
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.travelmap
 - [Next Vaccination](https://dnnr.us/apps/next-vaccination): Your child's vaccine schedule, turned into what to do next. AI: An AI data pipeline gathers and curates each country's official immunization guidance and matches it to your child's actual records, so the schedule reflects local rules without manual lookups.
+  - [한국어](https://dnnr.us/ko/apps/next-vaccination): 아이 예방접종 기록과 다음 일정 확인
+  - 실제 접종일을 기록하고 진료 때 보여 줄 접종 내역을 한 화면에 모아 보세요.
+  - Q: How can I prepare vaccination records for a pediatric appointment? A: Enter the dates of previous doses. Next Vaccination puts the records in a visit summary for your pediatrician.
+  - Q: Can I record observations after a visit? A: Yes. Use the reaction log for notes and discuss timing and medical questions with your child’s clinician.
+  - Q: 소아과 방문 전 접종 기록을 어떻게 정리하나요? A: 지금까지 접종한 날짜를 입력하면 진료용 요약 화면에서 기록을 보여 줄 수 있어요.
+  - Q: 접종 후 관찰한 내용을 남길 수 있나요? A: 접종 후 반응을 기록할 수 있습니다. 접종 시기와 건강 관련 판단은 담당 의료진과 상의하세요.
   - Next Vaccination organizes what to do now from your child's actual vaccination records, following the CDC child immunization schedule. Home changes with your situation, from ordinary days to vaccination day and the observation days after, and a one-screen visit summary is ready to show your pediatrician.
   - Highlights: Next doses calculated from the dates actually given; A clinic visit summary to show your pediatrician; After-care mode with a reaction log and family sharing.
   - App Store: https://apps.apple.com/app/id6811327424
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.nextvaccination
   - Website: https://nv.dnnr.us
 - [Vibin](https://dnnr.us/apps/vibin): Quick personality tests, love compatibility, and daily polls to share. AI: Generative AI narratives and context-aware translation power result readings, daily fortunes, and multilingual test content through an edge AI pipeline.
+  - [한국어](https://dnnr.us/ko/apps/vibin): 애착 유형과 소통 방식 테스트
+  - 짧은 질문에 답하고 나의 성향을 담은 결과 카드를 친구와 공유하세요.
+  - Q: Which quizzes can I take with friends? A: Vibin offers quizzes on attachment, relationships and communication, plus daily either-or polls.
+  - Q: How do I share a quiz result? A: Finish a quiz and share its poster-style result card with friends.
+  - Q: 친구와 어떤 테스트를 해 볼 수 있나요? A: 애착 유형과 연애 성향, 소통 방식 테스트를 해 보고 매일 바뀌는 양자택일 투표에도 참여해 보세요.
+  - Q: 결과를 어떻게 공유하나요? A: 테스트가 끝나면 포스터 형태의 결과 카드를 친구에게 보낼 수 있어요.
   - Vibin is a personality test and quiz app: quick tests on social style, love style, attachment, communication, and culture, plus daily this-or-that polls. Every result shows how rare your type is worldwide and which celebrities share it, then becomes a poster-style card you can share with friends.
   - Highlights: 14+ personality, love, and culture tests; World rarity and celebrity matches for every result; Daily polls and shareable result cards.
   - App Store: https://apps.apple.com/app/id6778024918
   - Google Play: https://play.google.com/store/apps/details?id=world.vibin.mobile
   - Website: https://vibin.world
 - [RemoveVoice](https://dnnr.us/apps/removevoice): Mute the voices in a video. Keep the waves, wind, and birdsong. AI: On-device neural source separation and voice activity detection isolate speech from ambience in real video audio, entirely on the phone, with no server and no uploads.
+  - [한국어](https://dnnr.us/ko/apps/removevoice): 동영상에서 말소리만 줄이기
+  - 파도 소리와 새소리 같은 배경음은 살리고 영상에 섞인 대화를 줄여 보세요.
+  - Q: How can I remove talking from a video without muting the waves? A: Select the clip in RemoveVoice. It separates speech from ambient sound so you can save a version with less talking.
+  - Q: Is the video sent to a server? A: No. RemoveVoice processes the clip on your phone.
+  - Q: 파도 소리는 살리고 대화만 줄일 수 있나요? A: 영상을 선택하면 말소리와 주변음을 분리합니다. 처리 결과를 확인한 뒤 새 영상을 저장하세요.
+  - Q: 영상이 외부로 전송되나요? A: 영상은 서버에 올리지 않고 휴대폰에서 처리합니다.
   - RemoveVoice removes people's voices from a video and leaves everything else the way you heard it: waves, wind, birdsong, rain, footsteps, the hum of a street. Because it targets speech instead of muting the whole track, the place still sounds like the place. Everything runs on your phone, with nothing uploaded.
   - Highlights: Targets speech only; nature and ambience stay; A fast pass plus a deeper pass for overlapping voices; Each voice is its own track: remove it or keep it with one switch.
   - How to use: 1. Choose a video from your photo library, or try the built-in sample clip. 2. Wait while the app finds and removes the voices on your phone. Long videos can take a while, so keep the app open. 3. Listen to the result. Each voice is its own track with a Remove switch, so you can keep a voice you want. "Find more voices" runs a stronger second pass for children's and overlapping voices. 4. Save the video (picture quality untouched), save the sound only, or share it.
@@ -129,26 +239,61 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. All apps are free
   - App Store: https://apps.apple.com/app/id6806716276
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.removevoice
 - [Globalist Notes](https://dnnr.us/apps/globalist-notes): Real Hyatt stays, documented: suites, lounges, breakfast, and fees. AI: A multimodal AI content pipeline describes stay photos and videos, indexes every hotel note for semantic search, and applies LLM trust & safety to community comments.
+  - [한국어](https://dnnr.us/ko/apps/globalist-notes): 하얏트 호텔 숙박 후기와 혜택 확인
+  - 실제 투숙 사진과 후기로 조식, 라운지, 객실 업그레이드 사례를 살펴보세요.
+  - Q: How can I check a Hyatt lounge before booking? A: Look up the hotel in Globalist Notes for stay reports, photos, lounge food and reported hours.
+  - Q: Does a past suite upgrade guarantee one for my stay? A: No. Reports describe individual stays. Confirm current benefits and availability with the hotel.
+  - Q: 예약 전에 라운지 음식과 운영 시간을 알 수 있나요? A: 호텔별 투숙 후기에 기록된 음식 사진과 운영 시간을 확인하세요. 현재 운영 시간은 호텔에 문의하세요.
+  - Q: 후기와 같은 객실 업그레이드를 받을 수 있나요? A: 후기는 개별 숙박 사례입니다. 적용 혜택과 객실 상황은 호텔에 확인하세요.
   - Globalist Notes helps travelers understand what to expect before booking a Hyatt hotel, choosing a premium room, or paying for lounge access. Built from real stays through a Globalist perspective, it documents suite upgrades, lounge food and hours, breakfast, resort fees, parking, pools, and practical stay notes, with photos and videos.
   - Highlights: Suite upgrades and lounge details from real stays; Breakfast, resort fee, parking, and pool notes; Save hotels and compare before you book.
   - App Store: https://apps.apple.com/app/id6775186859
   - Google Play: https://play.google.com/store/apps/details?id=com.globalistnotes.mobile
   - Website: https://globalistnotes.com
 - [Godsip](https://dnnr.us/apps/godsip): Greek gods and myths behind brand, film and game names. Word origins and a quiz.
+  - [한국어](https://dnnr.us/ko/apps/godsip): 브랜드와 단어에 숨은 그리스 로마 신화
+  - 브랜드나 영화 이름을 검색해 신화와 어떤 관련이 있는지 알아보세요.
+  - Q: How do I find the mythology behind a brand name? A: Enter a name in Godsip to see the associated figure, the story and the strength of the connection.
+  - Q: Can I look up more than brands? A: Yes. Try a film, a game, a science term or an everyday expression.
+  - Q: 브랜드 이름이 신화에서 왔는지 어떻게 확인하나요? A: 이름을 입력하면 관련 인물과 이야기, 연결 근거가 얼마나 뚜렷한지 카드로 볼 수 있습니다.
+  - Q: 브랜드 외에 어떤 단어를 검색할 수 있나요? A: 영화와 게임 제목, 과학 용어, 일상 표현을 검색해 보세요.
   - Nike, Amazon, Oracle, Atlas, Titan, Pandora's box… many of the names around us go back to Greek and Roman myth. Godsip tells you which ones really do, and which only sound like they do. Type a brand, film, game, science term or everyday word and get a one-screen card: the god or story behind the name, what actually happened, and a clear verdict on how solid the link is.
   - Highlights: Four kinds of verdict: official, widely held, indirect, or misconception; Every card shows its sources; Family tree of the Greek gods, today's card, quizzes, and collections.
   - App Store: https://apps.apple.com/app/id6826796652
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.mythorigins
 - [Snappy](https://dnnr.us/apps/snappy): The camera that is already recording. Stop after the moment, then pick the frame.
+  - [한국어](https://dnnr.us/ko/apps/snappy): 영상에서 원하는 순간을 사진으로 저장하기
+  - 카메라를 미리 열어 두고 장면이 지나간 뒤 가장 마음에 드는 한 컷을 고르세요.
+  - Q: How can I capture a jump without timing the shutter? A: Open Snappy before the jump. It keeps the last 30 seconds while recording. Stop afterward and scrub back to the frame you want.
+  - Q: Can I keep the clip as well as a photo? A: Snappy lets you save a selected frame as a photo or keep the recording as a video.
+  - Q: 점프하는 순간을 놓치지 않으려면요? A: 점프 전에 Snappy를 열어 두세요. 녹화 중 최근 30초를 유지하므로 점프가 끝나면 멈추고 원하는 순간으로 되돌릴 수 있어요.
+  - Q: 사진 대신 영상으로도 저장할 수 있나요? A: 원하는 프레임을 사진으로 저장하거나 녹화한 장면을 영상으로 남길 수 있어요.
   - Snappy is the camera for moments that are over before you can react. Open it and it is already recording, keeping the last 30 seconds as it goes. When the jump, the smile or the splash has happened, press stop, scrub back, and pick the exact frame you wanted. Save it as a photo, or keep the whole clip as a video. There is no account, and your captures stay on your phone.
   - Highlights: Already recording when it opens, so there is nothing to time; Scrub back through the take and save the exact frame; One press to start: Lock Screen or Control Center on iPhone, Quick Settings on Android.
   - App Store: https://apps.apple.com/app/id6804452910
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.snappy
 - [Mozzi](https://dnnr.us/apps/mozzi): Toddler photo play: wipe the mist, peek, listen, draw. No ads, no accounts.
+  - [한국어](https://dnnr.us/ko/apps/mozzi): 가족사진으로 즐기는 유아 놀이
+  - 사진 위의 안개를 닦고 짧은 설명을 들으며 손가락으로 그림을 그려 보세요.
+  - Q: Can my toddler play with our family photos? A: Yes. Choose photos in the parent area, then let your child reveal the pictures and draw on them.
+  - Q: Does Mozzi have ads or in-app purchases? A: No. Mozzi has no ads, purchases or sign-up. Parents can set the session length.
+  - Q: 가족사진을 놀이에 쓸 수 있나요? A: 보호자 화면에서 사진을 고르면 아이가 안개를 닦아 사진을 찾고 그 위에 그림을 그릴 수 있어요.
+  - Q: 광고나 앱 내 결제가 있나요? A: 광고와 결제, 회원가입이 없습니다. 보호자가 놀이 시간도 정할 수 있어요.
   - Mozzi is a small, quiet photo app for toddlers, about ages 2 to 5. Your child wipes away a soft mist to find a photo underneath, listens to a short sentence about it, and draws on the photo with a finger. You choose the photos: your own family pictures, plus more than 25 photo themes such as dogs, baby animals, trains, and dinosaurs. There are no ads, no purchases, and no accounts, and photos and drawings stay on your device.
   - Highlights: The child screen is pictures, sounds, and motion, with one short caption you can turn off; When play time is up, the album closes for a rest. No rewards, no streaks; Parent screen behind a gate, for photos, themes, and session length.
   - App Store: https://apps.apple.com/app/id6830694276
   - Google Play: https://play.google.com/store/apps/details?id=us.dnnr.mozzi
+- [절세권](https://dnnr.us/apps/aftertaxhome): Compare estimated taxes on a Korean apartment before you sell. (Android only.)
+  - [한국어](https://dnnr.us/ko/apps/aftertaxhome): 아파트 양도세와 보유세 계산하기
+  - 아파트를 검색해 예상 세액과 계산 근거를 살펴보고 매도 시점별 차이를 비교하세요.
+  - Q: Can I compare possible sale dates for a Korean apartment? A: 절세권 estimates how taxes may vary by sale date using the property and details you enter.
+  - Q: Are the estimates final tax bills? A: No. Review the cited provisions and confirm your situation with a qualified tax professional before filing.
+  - Q: 아파트를 팔 때 날짜별 양도세를 비교할 수 있나요? A: 아파트를 찾고 보유 정보를 입력하면 매도 시점에 따른 예상 세액 차이를 확인할 수 있습니다.
+  - Q: 계산 결과가 실제 납부액인가요? A: 입력한 조건에 따른 추정치입니다. 표시된 법령 근거를 살펴보고 신고 전 세무 전문가와 확인하세요.
+  - Search for a Korean apartment by name, review estimated capital gains and holding taxes, and compare possible sale dates. Check the assumptions and cited provisions before making a decision.
+  - Highlights: Apartment search by name; Sale date comparisons; References to tax provisions.
+  - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.apt
+  - Website: https://apt.dnnr.us/
 
 ## Policies
 

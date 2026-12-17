@@ -45,12 +45,29 @@
     }
     return null;
   }
+  // Use only known referral hosts. Keep explicit campaign links authoritative.
+  function assistantSource(ref) {
+    var host;
+    try { host = new URL(ref).hostname; } catch (e) { return null; }
+    var sources = {
+      'chatgpt.com': 'chatgpt', 'chat.openai.com': 'chatgpt',
+      'perplexity.ai': 'perplexity', 'gemini.google.com': 'gemini',
+      'claude.ai': 'claude', 'copilot.microsoft.com': 'copilot'
+    };
+    return sources[host.replace(/^www\./, '')] || null;
+  }
+
   var campaign = (function () {
     var ct = null, auto = false;
     try {
       var q = new URLSearchParams(location.search).get('ct');
       if (q && /^[A-Za-z0-9_-]{1,64}$/.test(q)) { ct = q; sessionStorage.setItem('dnnr_ct', q); sessionStorage.removeItem('dnnr_ct_auto'); }
-      else {
+      else if (assistantSource(document.referrer)) {
+        ct = 'ai_search_' + assistantSource(document.referrer);
+        auto = true;
+        sessionStorage.setItem('dnnr_ct', ct);
+        sessionStorage.setItem('dnnr_ct_auto', '1');
+      } else {
         ct = sessionStorage.getItem('dnnr_ct');
         auto = sessionStorage.getItem('dnnr_ct_auto') === '1';
         if (!ct) {
@@ -64,7 +81,10 @@
     ['tiktok', 'instagram', 'youtube', 'threads', 'facebook', 'x'].some(function (p) {
       if (ct.split('_').indexOf(p) >= 0) { platform = p; return true; }
     });
-    var referrer = 'utm_source%3D' + platform + '%26utm_medium%3Dsocial%26utm_campaign%3D' + ct;
+    var ai = /^ai_search_(chatgpt|perplexity|gemini|claude|copilot)$/.exec(ct);
+    var medium = ai ? 'referral' : 'social';
+    if (ai) platform = ai[1];
+    var referrer = 'utm_source%3D' + platform + '%26utm_medium%3D' + medium + '%26utm_campaign%3D' + ct;
     document.querySelectorAll('a[href^="https://apps.apple.com/app/id"], a[href^="https://play.google.com/store/apps/details?id="]').forEach(function (a) {
       var h = a.getAttribute('href');
       if (h.indexOf('apps.apple.com') > 0) {
@@ -76,7 +96,7 @@
     if (!auto) document.querySelectorAll('a[href^="/apps/"]').forEach(function (a) {
       if (a.getAttribute('href').indexOf('?') < 0) a.href = a.getAttribute('href') + '?ct=' + ct;
     });
-    return { ct: ct, platform: platform };
+    return { ct: ct, platform: platform, medium: medium };
   })();
 
   // Google Analytics 4. Visitors in the EEA, the UK and Switzerland are counted
@@ -92,7 +112,7 @@
     region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH']
   });
   gtag('js', new Date());
-  gtag('config', GA_ID, campaign ? { campaign_source: campaign.platform, campaign_medium: 'social', campaign_name: campaign.ct } : {});
+  gtag('config', GA_ID, campaign ? { campaign_source: campaign.platform, campaign_medium: campaign.medium, campaign_name: campaign.ct } : {});
   var ga = document.createElement('script');
   ga.async = true;
   ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;

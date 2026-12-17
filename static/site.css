@@ -499,3 +499,10 @@ tr:last-child td { border-bottom: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Keep Korean phrases readable while allowing long app names on small phones. */
+html[lang="ko"] body { word-break: keep-all; overflow-wrap: anywhere; }
+html[lang="ko"] .foot { display: flex; flex-wrap: wrap; gap: 12px 28px; }
+@media (max-width: 365px) {
+  html[lang="ko"] .nav a[href="/ko/support"] { display: none; }
+}

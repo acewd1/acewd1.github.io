@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Next Vaccination – 아이 예방접종 기록과 다음 일정 확인 — DNNR Tech</title>
+<meta name="description" content="실제 접종일을 기록하고 진료 때 보여 줄 접종 내역을 한 화면에 모아 보세요.">
+<link rel="canonical" href="https://dnnr.us/ko/apps/next-vaccination">
+<meta name="theme-color" content="#FAFAFB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0A0F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DNNR Tech">
+<meta property="og:title" content="Next Vaccination – 아이 예방접종 기록과 다음 일정 확인 — DNNR Tech">
+<meta property="og:description" content="실제 접종일을 기록하고 진료 때 보여 줄 접종 내역을 한 화면에 모아 보세요.">
+<meta property="og:url" content="https://dnnr.us/ko/apps/next-vaccination">
+<meta property="og:image" content="https://dnnr.us/static/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/static/favicon-32.png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/static/site.css?v=698293218a">
+<script src="/static/site.js?v=4dfb8e4fa0" defer></script>
+<link rel="alternate" hreflang="en" href="https://dnnr.us/apps/next-vaccination">
+<link rel="alternate" hreflang="ko" href="https://dnnr.us/ko/apps/next-vaccination">
+<link rel="alternate" hreflang="x-default" href="https://dnnr.us/apps/next-vaccination">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Next Vaccination", "description": "\uc2e4\uc81c \uc811\uc885\uc77c\uc744 \uae30\ub85d\ud558\uace0 \uc9c4\ub8cc \ub54c \ubcf4\uc5ec \uc904 \uc811\uc885 \ub0b4\uc5ed\uc744 \ud55c \ud654\uba74\uc5d0 \ubaa8\uc544 \ubcf4\uc138\uc694.", "url": "https://dnnr.us/ko/apps/next-vaccination", "image": "https://dnnr.us/static/apps/next-vaccination.png", "operatingSystem": "iOS, Android", "applicationCategory": "Family & Health", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": ["https://apps.apple.com/app/id6811327424", "https://play.google.com/store/apps/details?id=tech.dnnr.nextvaccination"], "sameAs": ["https://apps.apple.com/app/id6811327424", "https://play.google.com/store/apps/details?id=tech.dnnr.nextvaccination"], "author": {"@type": "Organization", "name": "DNNR Tech", "url": "https://dnnr.us"}, "inLanguage": "ko"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "\ud648", "item": "https://dnnr.us/"}, {"@type": "ListItem", "position": 2, "name": "\uc571", "item": "https://dnnr.us/ko/apps"}, {"@type": "ListItem", "position": 3, "name": "Next Vaccination", "item": "https://dnnr.us/ko/apps/next-vaccination"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ko", "mainEntity": [{"@type": "Question", "name": "\uc18c\uc544\uacfc \ubc29\ubb38 \uc804 \uc811\uc885 \uae30\ub85d\uc744 \uc5b4\ub5bb\uac8c \uc815\ub9ac\ud558\ub098\uc694?", "acceptedAnswer": {"@type": "Answer", "text": "\uc9c0\uae08\uae4c\uc9c0 \uc811\uc885\ud55c \ub0a0\uc9dc\ub97c \uc785\ub825\ud558\uba74 \uc9c4\ub8cc\uc6a9 \uc694\uc57d \ud654\uba74\uc5d0\uc11c \uae30\ub85d\uc744 \ubcf4\uc5ec \uc904 \uc218 \uc788\uc5b4\uc694."}}, {"@type": "Question", "name": "\uc811\uc885 \ud6c4 \uad00\ucc30\ud55c \ub0b4\uc6a9\uc744 \ub0a8\uae38 \uc218 \uc788\ub098\uc694?", "acceptedAnswer": {"@type": "Answer", "text": "\uc811\uc885 \ud6c4 \ubc18\uc751\uc744 \uae30\ub85d\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc811\uc885 \uc2dc\uae30\uc640 \uac74\uac15 \uad00\ub828 \ud310\ub2e8\uc740 \ub2f4\ub2f9 \uc758\ub8cc\uc9c4\uacfc \uc0c1\uc758\ud558\uc138\uc694."}}]}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="brandStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3BA6E8"/><stop offset=".38" stop-color="#8B6CE0"/><stop offset=".62" stop-color="#8CCB4F"/><stop offset=".85" stop-color="#F57FA0"/><stop offset="1" stop-color="#F7A26B"/>
+    </linearGradient>
+    <linearGradient id="brandFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3BA6E8"/><stop offset=".5" stop-color="#8B6CE0"/><stop offset="1" stop-color="#F57FA0"/>
+    </linearGradient>
+  </defs>
+</svg>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="/" aria-label="DNNR Tech home"><img src="/static/dnnr-mark.png" alt="" width="34" height="19">DNNR Tech</a>
+    <nav class="nav" aria-label="Primary"><a class="" href="/ko/apps" aria-current="page">앱</a><a class="" href="/ko/support">고객 지원</a><a class="btn btn-ink btn-sm" href="mailto:hello@dnnr.us">문의</a></nav>
+  </div>
+</header>
+<main>
+
+<div class="container"><div class="doc-hero detail-hero">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">홈</a> <span>/</span> <a href="/ko/apps">앱</a> <span>/</span> <span aria-current="page">Next Vaccination</span></nav><a href="/apps/next-vaccination" lang="en" hreflang="en">English</a>
+  <div class="app-hero">
+    <img class="app-hero-icon" src="/static/apps/next-vaccination.png" alt="" width="112" height="112">
+    <div><span class="kicker">iOS, Android</span><h1>Next Vaccination</h1>
+      <p class="lead">아이 예방접종 기록과 다음 일정 확인</p>
+      <div class="stores" style="margin-top:22px"><a class="btn btn-ink" href="https://apps.apple.com/app/id6811327424" rel="noopener" aria-label="Next Vaccination on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.64c-.02-2.24 1.83-3.32 1.91-3.37-1.04-1.52-2.66-1.73-3.24-1.75-1.38-.14-2.69.81-3.39.81-.7 0-1.78-.79-2.92-.77-1.5.02-2.89.87-3.66 2.22-1.56 2.71-.4 6.72 1.12 8.91.74 1.07 1.63 2.28 2.8 2.23 1.12-.04 1.55-.73 2.9-.73 1.36 0 1.74.73 2.93.71 1.21-.02 1.98-1.09 2.72-2.17.86-1.25 1.21-2.46 1.23-2.52-.03-.01-2.36-.9-2.4-3.57zM14.14 6.07c.62-.75 1.04-1.8.92-2.84-.89.04-1.97.59-2.61 1.34-.57.66-1.07 1.73-.94 2.75.99.08 2.01-.5 2.63-1.25z"/></svg>App Store</a><a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=tech.dnnr.nextvaccination" rel="noopener" aria-label="Next Vaccination on Google Play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.6 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.4-9.7L4.6 2.3zm10.8 11.1 2.8 2.9-11.6 6.6c-.4.2-.8.3-1.1.2l9.9-9.7zm4.4-3.6c.7.4 1 .9 1 1.4s-.3 1.1-1 1.4l-2.5 1.4-3-3.1 3-3.1 2.5 2zM6.6 1.1l11.6 6.6-2.8 2.9-9.9-9.7c.3-.1.7 0 1.1.2z"/></svg>Google Play</a></div>
+    </div>
+  </div>
+</div></div>
+<section style="padding-top:16px"><div class="container app-detail">
+  <div class="prose"><p>실제 접종일을 기록하고 진료 때 보여 줄 접종 내역을 한 화면에 모아 보세요.</p><h2>자주 묻는 질문</h2><div class="faq"><details class="faq-item"><summary>소아과 방문 전 접종 기록을 어떻게 정리하나요?</summary><p>지금까지 접종한 날짜를 입력하면 진료용 요약 화면에서 기록을 보여 줄 수 있어요.</p></details><details class="faq-item"><summary>접종 후 관찰한 내용을 남길 수 있나요?</summary><p>접종 후 반응을 기록할 수 있습니다. 접종 시기와 건강 관련 판단은 담당 의료진과 상의하세요.</p></details></div>
+    <p class="muted-links"><a href="/ko/support">고객 지원</a> · <a href="/ko/privacy-policy">개인정보처리방침</a> · <a href="/ko/delete-account">데이터 삭제</a></p>
+    <a class="btn btn-ghost" href="/ko/apps">다른 앱 보기</a>
+  </div>
+  <div class="shots" aria-label="앱 화면"><img src="/static/apps/shots/next-vaccination-1.jpg" alt="Next Vaccination 화면 1" width="360" height="782" loading="lazy"><img src="/static/apps/shots/next-vaccination-2.jpg" alt="Next Vaccination 화면 2" width="360" height="782" loading="lazy"><img src="/static/apps/shots/next-vaccination-3.jpg" alt="Next Vaccination 화면 3" width="360" height="782" loading="lazy"></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot"><a href="/ko/apps">앱 둘러보기</a><a href="/ko/support">고객 지원</a><a href="/ko/privacy-policy">개인정보처리방침</a><!--email_off--><a href="mailto:hello@dnnr.us">hello@dnnr.us</a><!--/email_off--></div>
+    <div class="copyright"><span>© 2026 DNNR Tech. All rights reserved.</span><span>각 앱은 독립적으로 운영되며 언급된 브랜드와 제휴 관계가 없습니다.</span></div>
+  </div>
+</footer>
+
+<dialog class="modal" id="contact-dialog" aria-labelledby="contact-title">
+  <div class="mhead">
+    <div><h2 id="contact-title">Get in touch</h2><p>Tell us what you're working on. We'll get back to you by email.</p></div>
+    <button class="close" type="button" data-close aria-label="Close">×</button>
+  </div>
+  <div class="mbody">
+<form class="form contact-form" data-source="dialog" novalidate>
+  <div class="row">
+    <div class="field"><label for="dlg-name">Name</label><input id="dlg-name" name="name" autocomplete="name" maxlength="100" required><span class="err" aria-live="polite"></span></div>
+    <div class="field"><label for="dlg-email">Email</label><input id="dlg-email" name="email" type="email" autocomplete="email" maxlength="200" required placeholder="you@company.com"><span class="err" aria-live="polite"></span></div>
+  </div>
+  <div class="row">
+    <div class="field"><label for="dlg-company">Company <span class="opt">(optional)</span></label><input id="dlg-company" name="company" autocomplete="organization" maxlength="120"></div>
+    <div class="field"><label for="dlg-topic">Topic</label><select id="dlg-topic" name="topic"><option selected>Consulting inquiry</option><option>Partnership</option><option>App support</option><option>Privacy request</option><option>Data deletion request</option><option>Other</option></select></div>
+  </div>
+  <div class="field"><label for="dlg-message">How can we help?</label><textarea id="dlg-message" name="message" maxlength="4000" required placeholder="Tell us about your product, stage, and timeline."></textarea><span class="err" aria-live="polite"></span></div>
+  <div class="hp" aria-hidden="true"><label for="dlg-website">Website</label><input id="dlg-website" name="website" tabindex="-1" autocomplete="off"></div>
+  <div class="foot">
+    <p class="note">We use your details only to reply to you. See our <a href="/privacy-policy">Privacy Policy</a>.</p>
+    <button class="btn btn-ink" type="submit">Send message</button>
+  </div>
+  <p class="status" role="alert"></p>
+</form>
+<div class="form-done" hidden>
+  <div class="ok"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
+  <h3>Thanks, your message is on its way.</h3>
+  <p>We'll reply to the email you provided, usually within a few business days.</p>
+</div></div>
+</dialog>
+</body>
+</html>

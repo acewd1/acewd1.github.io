@@ -3,8 +3,8 @@
 
     python3 _src/build.py
 
-Inputs:  _src/apps.json (app registry), _src/content/*.html (long-form copy)
-Outputs: index.html, services.html, apps.html, contact.html, privacy-policy.html,
+Inputs:  _src/app_search.json (localized summaries and questions), _src/apps.json (app registry), _src/content/*.html (long-form copy)
+Outputs: apps/*.html, ko/apps.html, ko/apps/*.html, llms*.txt, index.html, services.html, apps.html, contact.html, privacy-policy.html,
          support.html, delete-account.html, ko/{privacy-policy,support,delete-account}.html
          (Korean, reachable only by URL), academic_cv_support.html, 404.html,
          sitemap.xml, robots.txt
@@ -185,7 +185,21 @@ def layout(*, path, title, description, body, current="", head_extra="", lang="e
     full_title = title if title.startswith("DNNR Tech") else f"{title} — DNNR Tech"
     cur = ' aria-current="page"'
     nav = [("/services", "Services", "services", ""), ("/apps", "Apps", "apps", ""), ("/support", "Support", "support", "hide-sm")]
+    if lang == "ko":
+        nav = [("/ko/apps", "앱", "apps", ""), ("/ko/support", "고객 지원", "support", "")]
     nav_html = "".join(f'<a class="{c}" href="{h}"{cur if k == current else ""}>{l}</a>' for h, l, k, c in nav)
+    contact = contact_btn("Contact", "nav_contact", cls="btn btn-ink btn-sm")
+    if lang == "ko":
+        contact = f'<a class="btn btn-ink btn-sm" href="mailto:{EMAIL}">문의</a>'
+    footer = f'<div class="foot"><a href="/ko/apps">앱 둘러보기</a><a href="/ko/support">고객 지원</a><a href="/ko/privacy-policy">개인정보처리방침</a>{EMAIL_HTML}</div>' if lang == "ko" else f"""<div class="foot">
+      <div class="about">
+        <a class="brand" href="/"><img src="/static/dnnr-mark.png" alt="" width="34" height="19">DNNR Tech</a>
+        <p>Daily needs, naturally refined. AI products and startup consulting from {CITY}.</p>
+      </div>
+      <div><b>Company</b><a href="/services">Services</a><a href="/apps">Apps</a><a href="/contact" data-contact data-source="footer_contact">Contact</a>{EMAIL_HTML}</div>
+      <div><b>Help</b><a href="/support">Support</a><a href="/delete-account">Data deletion</a></div>
+      <div><b>Legal</b><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div>
+    </div>"""
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -218,7 +232,7 @@ def layout(*, path, title, description, body, current="", head_extra="", lang="e
 <header class="site-header">
   <div class="container bar">
     <a class="brand" href="/" aria-label="DNNR Tech home"><img src="/static/dnnr-mark.png" alt="" width="34" height="19">DNNR Tech</a>
-    <nav class="nav" aria-label="Primary">{nav_html}{contact_btn("Contact", "nav_contact", cls="btn btn-ink btn-sm")}</nav>
+    <nav class="nav" aria-label="Primary">{nav_html}{contact}</nav>
   </div>
 </header>
 <main>
@@ -226,16 +240,8 @@ def layout(*, path, title, description, body, current="", head_extra="", lang="e
 </main>
 <footer class="site-footer">
   <div class="container">
-    <div class="foot">
-      <div class="about">
-        <a class="brand" href="/"><img src="/static/dnnr-mark.png" alt="" width="34" height="19">DNNR Tech</a>
-        <p>Daily needs, naturally refined. AI products and startup consulting from {CITY}.</p>
-      </div>
-      <div><b>Company</b><a href="/services">Services</a><a href="/apps">Apps</a><a href="/contact" data-contact data-source="footer_contact">Contact</a>{EMAIL_HTML}</div>
-      <div><b>Help</b><a href="/support">Support</a><a href="/delete-account">Data deletion</a></div>
-      <div><b>Legal</b><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div>
-    </div>
-    <div class="copyright"><span>© {YEAR} DNNR Tech. All rights reserved.</span><span>Our apps are independent and not affiliated with the brands they reference.</span></div>
+    {footer}
+    <div class="copyright"><span>© {YEAR} DNNR Tech. All rights reserved.</span><span>{"각 앱은 독립적으로 운영되며 언급된 브랜드와 제휴 관계가 없습니다." if lang == "ko" else "Our apps are independent and not affiliated with the brands they reference."}</span></div>
   </div>
 </footer>
 {CONTACT_DIALOG if dialog else ""}
@@ -421,7 +427,7 @@ PROOFS = [
     ("eye", "Multimodal AI", "what-to-eat", "Vision-language AI that reads any menu from one photo and explains every dish."),
     ("text", "Generative AI", "targeted-resume-ai", "Parses a job post and rewrites a resume to match it."),
     ("search", "Semantic discovery", "tj-near-hot", "Vector-embedding search plus LLM trust & safety for a shopper community."),
-    ("cpu", "On-device computer vision", "swing-like-pro", "Frame-by-frame pose tracking and 3D swing comparison, entirely on the phone."),
+    ("cpu", "On-device computer vision", "swing-like-pro", "Compare your swing with a pro’s frame by frame, entirely on your phone."),
     ("shield", "Privacy-first on-device AI", "golf-passport", "Reconstructs every course a golfer has played from photo data, with no uploads."),
     ("layers", "AI data pipelines", "charge-and-grab", "Structures live place data around every Supercharger into instant recommendations."),
 ]
@@ -687,6 +693,7 @@ def page_apps():
     <h1>Our apps</h1>
     <p class="lead">AI-powered products we design, build, and operate ourselves, from multimodal and generative AI to privacy-first on-device intelligence. Available on the App Store and Google Play.</p>
     <div class="stores" style="margin-top:24px">
+      <a href="/ko/apps" class="btn btn-ghost btn-sm" lang="ko" hreflang="ko">한국어</a>
       <a class="btn btn-ghost btn-sm" href="/ios">{APPLE}App Store</a>
       <a class="btn btn-ghost btn-sm" href="/android">{PLAY}Google Play</a>
     </div>
@@ -697,7 +704,7 @@ def page_apps():
 {cta("Want to build an app like these?", "We help startups design, build, and launch AI-powered apps.", "apps_cta", "Start a project")}"""
     return layout(path="/apps", title="Apps", current="apps",
                   description="AI-powered iPhone and Android apps built and run by DNNR Tech, including What to Eat, TJ Near & Hot, AutoMiles, Golf Passport, and more.",
-                  body=body, head_extra=f'<script type="application/ld+json">{json.dumps(ld)}</script>')
+                  body=body, head_extra=alternates("/apps") + f'<script type="application/ld+json">{json.dumps(ld)}</script>')
 
 
 
@@ -812,7 +819,79 @@ def shot_height(slug, i):
     return 780
 
 
-def page_app_detail(a):
+SEARCH = json.loads((SRC / "app_search.json").read_text())
+
+
+def alternates(path):
+    return "\n".join(f'<link rel="alternate" hreflang="{lang}" href="{SITE}{prefix}{path}">'
+                     for lang, prefix in (("en", ""), ("ko", "/ko"), ("x-default", "")))
+
+
+def app_questions(a, lang):
+    pairs = SEARCH[a["slug"]][lang]
+    title = "자주 묻는 질문" if lang == "ko" else "Frequently asked questions"
+    items = "".join(f'<details class="faq-item"><summary>{e(q)}</summary><p>{e(answer)}</p></details>'
+                    for q, answer in pairs)
+    schema = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+              "mainEntity": [{"@type": "Question", "name": q,
+                              "acceptedAnswer": {"@type": "Answer", "text": answer}} for q, answer in pairs]}
+    return f'<h2>{title}</h2><div class="faq">{items}</div>', schema
+
+
+def page_apps_ko():
+    cards = "".join(f"""
+      <article class="app-card"><div class="body">
+        <div class="head"><img class="icon" src="/static/apps/{a['slug']}.png" alt="" width="64" height="64" loading="lazy"></div>
+        <h3><a class="stretch" href="/ko/apps/{a['slug']}">{e(a['name'])}</a></h3>
+        <p>{e(SEARCH[a['slug']]['title'])}</p>
+      </div><div class="links">{store_links(a)}</div></article>""" for a in APPS)
+    body = f"""<div class="container"><div class="doc-hero">
+    <a href="/apps" lang="en" hreflang="en">English</a><h1>앱 둘러보기</h1>
+    <p class="lead">앱을 선택해 주요 기능과 사용 방법을 확인하세요.</p></div>
+    <div class="app-grid" style="margin-bottom:56px">{cards}</div></div>"""
+    return layout(path="/ko/apps", title="앱 둘러보기", current="apps", lang="ko",
+                  description="여행 지도, 골프 스윙 비교, 메뉴 번역부터 차량 주행 기록까지 DNNR Tech 앱의 기능과 설치 링크를 확인하세요.",
+                  body=body, head_extra=alternates("/apps"))
+
+
+def korean_detail(a, shots, app_ld):
+    slug = a["slug"]
+    path = "/apps/" + slug
+    copy = SEARCH[slug]
+    faq, faq_ld = app_questions(a, "ko")
+    trail = [("홈", "/"), ("앱", "/ko/apps"), (a["name"], "/ko" + path)]
+    ld = [dict(app_ld, description=copy["lead"], url=SITE + "/ko" + path, inLanguage="ko"),
+          breadcrumbs_ld(trail), faq_ld]
+    privacy = a.get("privacy_url", "/ko/privacy-policy")
+    deletion = a.get("deletion_url", "/ko/delete-account")
+    shots = shots.replace(" screenshot ", " 화면 ")
+    body = f"""
+<div class="container"><div class="doc-hero detail-hero">
+  {crumbs(trail)}<a href="{path}" lang="en" hreflang="en">English</a>
+  <div class="app-hero">
+    <img class="app-hero-icon" src="/static/apps/{slug}.png" alt="" width="112" height="112">
+    <div><span class="kicker">{e(os_list(a))}</span><h1>{e(a['name'])}</h1>
+      <p class="lead">{e(copy['title'])}</p>
+      <div class="stores" style="margin-top:22px">{store_links(a, 'btn btn-ink', 'btn btn-ghost' if ios_url(a) else 'btn btn-ink')}</div>
+    </div>
+  </div>
+</div></div>
+<section style="padding-top:16px"><div class="container app-detail">
+  <div class="prose"><p>{e(copy['lead'])}</p>{faq}
+    <p class="muted-links"><a href="/ko/support">고객 지원</a> · <a href="{privacy}">개인정보처리방침</a> · <a href="{deletion}">데이터 삭제</a></p>
+    <a class="btn btn-ghost" href="/ko/apps">다른 앱 보기</a>
+  </div>
+  <div class="shots{' wide' if shots and shot_height(slug, 1) < 360 else ''}" aria-label="앱 화면">{shots}</div>
+</div></section>"""
+    return layout(path="/ko" + path, title=a["name"] + " – " + copy["title"], current="apps", lang="ko",
+                  description=copy["lead"], body=body, head_extra=alternates(path) + "\n" + json_scripts(ld))
+
+
+def json_scripts(objects):
+    return "\n".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in objects)
+
+
+def page_app_detail(a, lang="en"):
     path = f"/apps/{a['slug']}"
     shots = "".join(f'<img src="/static/apps/shots/{a["slug"]}-{i}.jpg{'?v=' + a['shots_v'] if a.get('shots_v') else ''}" alt="{e(a["name"])} screenshot {i}" width="360" height="{shot_height(a["slug"], i)}" loading="lazy">'
                     for i in (1, 2, 3) if (ROOT / "static" / "apps" / "shots" / f"{a['slug']}-{i}.jpg").exists())
@@ -835,6 +914,10 @@ def page_app_detail(a):
          "author": {"@type": "Organization", "name": "DNNR Tech", "url": SITE}},
         breadcrumbs_ld(trail),
     ]
+    if lang == "ko":
+        return korean_detail(a, shots, ld[0])
+    faq, faq_ld = app_questions(a, lang)
+    ld.append(faq_ld)
     site_link = f'<a class="btn btn-ghost" href="{e(a["site"])}" rel="noopener">Website{ARROW}</a>' if a.get("site") else ""
     how_to = (f"<h2>How to use</h2><ol>{''.join(f'<li>{e(x)}</li>' for x in a['how_to'])}</ol>" if a.get("how_to") else "") + \
              (f"<h2>Good to know</h2><ul>{''.join(f'<li>{e(x)}</li>' for x in a['good_to_know'])}</ul>" if a.get("good_to_know") else "")
@@ -842,7 +925,7 @@ def page_app_detail(a):
     body = f"""
 <div class="container">
   <div class="doc-hero detail-hero">
-    {crumbs(trail)}
+    {crumbs(trail)}<a href="/ko{path}" lang="ko" hreflang="ko">한국어</a>
     <div class="app-hero">
       <img class="app-hero-icon" src="/static/apps/{a['slug']}.png" alt="{e(a['name'])} app icon" width="112" height="112">
       <div>
@@ -862,8 +945,9 @@ def page_app_detail(a):
       {ai_block}
       <h2>Highlights</h2>
       <ul class="checks" style="grid-template-columns:1fr">{''.join(f'<li>{icon("check")}{e(h)}</li>' for h in a['highlights'])}</ul>{how_to}
-      <p class="muted-links">Free on {store_names(a)}. <a href="/support">Support</a> · <a href="{a.get('privacy_url', '/privacy-policy')}">Privacy Policy</a> · <a href="{a.get('deletion_url', '/delete-account')}">Data deletion</a></p>
+      <p class="muted-links">Free to download on {store_names(a)}. <a href="/support">Support</a> · <a href="{a.get('privacy_url', '/privacy-policy')}">Privacy Policy</a> · <a href="{a.get('deletion_url', '/delete-account')}">Data deletion</a></p>
       {extra}
+      {faq}
     </div>
     <div class="shots{' wide' if shots and shot_height(a['slug'], 1) < 360 else ''}" aria-label="Screenshots">{shots}</div>
   </div>
@@ -876,8 +960,8 @@ def page_app_detail(a):
   </div>
 </section>"""
     return layout(path=path, title=a.get("seo_title") or f"{a['name']} — {a['tagline'].rstrip('.')}", current="apps",
-                  description=f"{a.get('seo_description') or a['description']} Free on {os_names(a)}.",
-                  body=body, head_extra="\n".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld))
+                  description=f"{a.get('seo_description') or a['description']} For {os_names(a)}.",
+                  body=body, head_extra=alternates(path) + "\n" + json_scripts(ld))
 
 
 def llms_txt(full=False):
@@ -885,7 +969,7 @@ def llms_txt(full=False):
          "> DNNR Tech is a technology company based in San Jose, California (Silicon Valley). It builds AI-powered consumer apps "
          "for iOS and Android and provides startup consulting: AI product and MVP development, mobile app development, and AI "
          "integration advisory. Motto: \"Daily Needs, Naturally Refined.\"", "",
-         "Contact: hello@dnnr.us or the form at https://dnnr.us/contact. All apps are free on the App Store and Google Play.", ""]
+         "Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s store listing for availability and optional purchases.", ""]
     L += ["## Company", "",
           f"- [Home]({SITE}/): What DNNR Tech does — AI products and startup consulting.",
           f"- [Services]({SITE}/services): Consulting services, process, and AI we've shipped.",
@@ -897,12 +981,16 @@ def llms_txt(full=False):
         if full:
             L += [f"  - Includes: {'; '.join(sv['points'])}.", f"  - Typical deliverables: {'; '.join(sv['deliverables'])}."]
             L += [f"  - Q: {q} A: {a}" for q, a in sv["faq"]]
-    L += ["", "## Apps (free; iOS and Android unless noted)", ""]
+    L += ["", "## Apps (iOS and Android unless noted)", ""]
     for a in APPS:
         ai = f" AI: {a['ai_story']}" if a.get("ai_story") else ""
         only = "" if ios_url(a) and play_url(a) else f" ({os_list(a)} only.)"
         L.append(f"- [{a['name']}]({SITE}/apps/{a['slug']}): {a['tagline']}{only}{ai}")
+        copy = SEARCH[a["slug"]]
+        L.append(f"  - [한국어]({SITE}/ko/apps/{a['slug']}): {copy['title']}")
         if full:
+            L += [f"  - {copy['lead']}"]
+            L += [f"  - Q: {q} A: {answer}" for lang in ("en", "ko") for q, answer in copy[lang]]
             L += [f"  - {a['description']}", f"  - Highlights: {'; '.join(a['highlights'])}."]
             L += [f"  - How to use: {' '.join(f'{i}. {x}' for i, x in enumerate(a['how_to'], 1))}"] if a.get("how_to") else []
             L += [f"  - Good to know: {' '.join(a['good_to_know'])}"] if a.get("good_to_know") else []
@@ -1047,6 +1135,7 @@ def page_404():
 
 def sitemap():
     paths = (["/", "/services"] + [f"/services/{sv['slug']}" for sv in SERVICES] + ["/apps"] + [f"/apps/{a['slug']}" for a in APPS]
+             + ["/ko/apps"] + [f"/ko/apps/{a['slug']}" for a in APPS]
              + ["/contact", "/support", "/delete-account", "/privacy-policy", "/terms", "/academic_cv_support"])
     today = date.today().isoformat()
     urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod></url>" for p in paths)
@@ -1054,6 +1143,8 @@ def sitemap():
 
 
 def main():
+    if set(SEARCH) != set(BY_SLUG):
+        raise ValueError(f"Missing or stale app search entries: {set(SEARCH) ^ set(BY_SLUG)}")
     privacy_en, privacy_ko = page_privacy()
     support_en, support_ko = page_support()
     delete_en, delete_ko = page_delete()
@@ -1061,6 +1152,8 @@ def main():
         "index.html": page_home(),
         "services.html": page_services(),
         "apps.html": page_apps(),
+        "ko/apps.html": page_apps_ko(),
+        **{f"ko/apps/{a['slug']}.html": page_app_detail(a, "ko") for a in APPS},
         "contact.html": page_contact(),
         "privacy-policy.html": privacy_en,
         "support.html": support_en,
@@ -1080,7 +1173,7 @@ def main():
     }
     for name, text in pages.items():
         (ROOT / name).parent.mkdir(parents=True, exist_ok=True)
-        (ROOT / name).write_text(text)
+        (ROOT / name).write_text(re.sub(r" +\n", "\n", text))
     missing = [a["slug"] for a in APPS if not (ROOT / "static" / "apps" / f"{a['slug']}.png").exists()]
     if missing:
         raise SystemExit(f"Missing icons in static/apps/: {missing}")

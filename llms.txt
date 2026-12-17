@@ -2,7 +2,7 @@
 
 > DNNR Tech is a technology company based in San Jose, California (Silicon Valley). It builds AI-powered consumer apps for iOS and Android and provides startup consulting: AI product and MVP development, mobile app development, and AI integration advisory. Motto: "Daily Needs, Naturally Refined."
 
-Contact: hello@dnnr.us or the form at https://dnnr.us/contact. All apps are free on the App Store and Google Play.
+Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s store listing for availability and optional purchases.
 
 ## Company
 
@@ -17,30 +17,54 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. All apps are free
 - [Mobile app development](https://dnnr.us/services/mobile-app-development): Native iOS and Android apps, built to production quality and launched on both stores. Ideal for: Startups that need a production-ready app on both platforms, with the backend to run it.
 - [AI integration advisory](https://dnnr.us/services/ai-integration-advisory): Bring production-grade generative and multimodal AI into your product, with cost and quality under control. Ideal for: Products that want to add AI features, or teams whose AI costs and quality need a second look.
 
-## Apps (free; iOS and Android unless noted)
+## Apps (iOS and Android unless noted)
 
 - [TJ Near & Hot](https://dnnr.us/apps/tj-near-hot): The Trader Joe's finds shoppers love, at the store near you. AI: An AI discovery engine: vector-embedding semantic search understands what shoppers mean, while LLM-powered trust & safety moderates community posts and photos.
+  - [한국어](https://dnnr.us/ko/apps/tj-near-hot): 트레이더 조 매장과 인기 상품 찾기
 - [What to Eat](https://dnnr.us/apps/what-to-eat): Point your camera at any menu and see what every dish really is. AI: Multimodal vision-language AI reads a photo of a menu in any language, identifies every dish, and explains it with real photos in seconds.
-- [AutoMiles](https://dnnr.us/apps/automiles): Every drive logged automatically. No monthly cap, no paywall. AI: Context-aware trip intelligence detects every drive in the background and infers its purpose from your routes and tagged places, so the mileage log writes itself.
+  - [한국어](https://dnnr.us/ko/apps/what-to-eat): 사진으로 해외 식당 메뉴 번역하기
+- [AutoMiles](https://dnnr.us/apps/automiles): Track mileage automatically and keep driving expenses together. AI: Context-aware trip intelligence detects every drive in the background and infers its purpose from your routes and tagged places, so the mileage log writes itself.
+  - [한국어](https://dnnr.us/ko/apps/automiles): 자동 주행 기록과 차량 경비 관리
 - [StampRescue](https://dnnr.us/apps/stamprescue): National park stamps nearby, and a park journal that fills itself. AI: Privacy-first, on-device intelligence mines the location and time data in your photo library to reconstruct every park you've visited, with no uploads, and connects travelers through a location-based community.
+  - [한국어](https://dnnr.us/ko/apps/stamprescue): 미국 국립공원 스탬프 위치 찾기
 - [Golf Passport](https://dnnr.us/apps/golf-passport): Find courses anywhere and let your rounds log themselves. AI: Privacy-first, on-device intelligence reconstructs every course you've played from the location data in your photos, with no uploads, and connects golfers through a course-by-course community.
+  - [한국어](https://dnnr.us/ko/apps/golf-passport): 골프장 검색과 라운드 기록
 - [Charge&Grab](https://dnnr.us/apps/charge-and-grab): See the food, coffee, and restrooms near each Supercharger. AI: An AI data pipeline aggregates and structures live place data around every Supercharger, turning scattered listings into instant, walkable recommendations.
-- [Swing Like Pro](https://dnnr.us/apps/swing-like-pro): Compare your golf swing side by side with the pros. AI: On-device computer vision tracks body pose frame by frame and compares your swing with a pro's in 3D, with no sensors and no uploads.
+  - [한국어](https://dnnr.us/ko/apps/charge-and-grab): 슈퍼차저 근처 식당과 화장실 찾기
+- [Swing Like Pro](https://dnnr.us/apps/swing-like-pro): Compare your golf swing side by side with the pros. AI: Your phone tracks body positions frame by frame without a wearable sensor or video upload.
+  - [한국어](https://dnnr.us/ko/apps/swing-like-pro): 프로와 내 골프 스윙 비교하기
 - [Time Zone Alarm](https://dnnr.us/apps/time-zone-alarm): Set an alarm on another city's clock. No mental math. AI: Natural-language AI turns a casual phrase into the right city and time zone, powering alarms that follow any clock in the world.
+  - [한국어](https://dnnr.us/ko/apps/time-zone-alarm): 해외 도시 시간에 맞춰 알람 설정하기
 - [BapMap](https://dnnr.us/apps/bapmap): Know exactly what to order at Korean restaurants. AI: Multilingual LLMs translate and moderate community content across four languages, turning a local food guide into a global one.
+  - [한국어](https://dnnr.us/ko/apps/bapmap): 미국 한식당과 대표 메뉴 찾기
 - [Wagyu Beef Finder](https://dnnr.us/apps/wagyu-beef-finder): Find stores and butchers that carry wagyu near you. AI: An AI data pipeline gathers and normalizes retailer data nationwide, turning a hard-to-find product into a searchable map.
+  - [한국어](https://dnnr.us/ko/apps/wagyu-beef-finder): 근처 와규 판매점 찾기
 - [Secret Menu for Super Duper](https://dnnr.us/apps/secret-menu-super-duper): A fan-made guide to favorites and off-menu burger combos. AI: LLM-powered trust & safety automatically reviews every fan submission and comment, keeping a user-generated menu helpful and clean.
+  - [한국어](https://dnnr.us/ko/apps/secret-menu-super-duper): 슈퍼두퍼 버거 조합과 주문 팁
 - [Snap & Shake](https://dnnr.us/apps/snap-and-shake): Snap your ingredients and get a cocktail you can make tonight. AI: Multimodal AI recognizes bottles and ingredients from a single photo and generates cocktail recipes tailored to what you have.
+  - [한국어](https://dnnr.us/ko/apps/snap-and-shake): 집에 있는 재료로 칵테일 만들기
 - [Targeted Resume AI](https://dnnr.us/apps/targeted-resume-ai): Tailor your resume to each job post in minutes. AI: Generative AI parses any job post, as text, a link, or a screenshot, and rewrites your resume to match what the employer is looking for.
+  - [한국어](https://dnnr.us/ko/apps/targeted-resume-ai): 채용 공고에 맞춰 이력서 다듬기
 - [Academic CV AI](https://dnnr.us/apps/academic-cv-ai): Tailor your CV and statement for every grad program. AI: Search-grounded generative AI researches each graduate program on the web and tailors your CV and statement of purpose to it.
+  - [한국어](https://dnnr.us/ko/apps/academic-cv-ai): 대학원 지원용 CV와 학업계획서 준비
 - [Wanderlit](https://dnnr.us/apps/wanderlit): A glowing map of everywhere you've been, drawn from your photos. AI: Privacy-first, on-device intelligence reads the location and time data in your photo library and reconstructs your travel history across 29,000+ cities, with no uploads and no account.
+  - [한국어](https://dnnr.us/ko/apps/wanderlit): 여행 사진으로 세계지도 만들기
 - [Next Vaccination](https://dnnr.us/apps/next-vaccination): Your child's vaccine schedule, turned into what to do next. AI: An AI data pipeline gathers and curates each country's official immunization guidance and matches it to your child's actual records, so the schedule reflects local rules without manual lookups.
+  - [한국어](https://dnnr.us/ko/apps/next-vaccination): 아이 예방접종 기록과 다음 일정 확인
 - [Vibin](https://dnnr.us/apps/vibin): Quick personality tests, love compatibility, and daily polls to share. AI: Generative AI narratives and context-aware translation power result readings, daily fortunes, and multilingual test content through an edge AI pipeline.
+  - [한국어](https://dnnr.us/ko/apps/vibin): 애착 유형과 소통 방식 테스트
 - [RemoveVoice](https://dnnr.us/apps/removevoice): Mute the voices in a video. Keep the waves, wind, and birdsong. AI: On-device neural source separation and voice activity detection isolate speech from ambience in real video audio, entirely on the phone, with no server and no uploads.
+  - [한국어](https://dnnr.us/ko/apps/removevoice): 동영상에서 말소리만 줄이기
 - [Globalist Notes](https://dnnr.us/apps/globalist-notes): Real Hyatt stays, documented: suites, lounges, breakfast, and fees. AI: A multimodal AI content pipeline describes stay photos and videos, indexes every hotel note for semantic search, and applies LLM trust & safety to community comments.
+  - [한국어](https://dnnr.us/ko/apps/globalist-notes): 하얏트 호텔 숙박 후기와 혜택 확인
 - [Godsip](https://dnnr.us/apps/godsip): Greek gods and myths behind brand, film and game names. Word origins and a quiz.
+  - [한국어](https://dnnr.us/ko/apps/godsip): 브랜드와 단어에 숨은 그리스 로마 신화
 - [Snappy](https://dnnr.us/apps/snappy): The camera that is already recording. Stop after the moment, then pick the frame.
+  - [한국어](https://dnnr.us/ko/apps/snappy): 영상에서 원하는 순간을 사진으로 저장하기
 - [Mozzi](https://dnnr.us/apps/mozzi): Toddler photo play: wipe the mist, peek, listen, draw. No ads, no accounts.
+  - [한국어](https://dnnr.us/ko/apps/mozzi): 가족사진으로 즐기는 유아 놀이
+- [절세권](https://dnnr.us/apps/aftertaxhome): Compare estimated taxes on a Korean apartment before you sell. (Android only.)
+  - [한국어](https://dnnr.us/ko/apps/aftertaxhome): 아파트 양도세와 보유세 계산하기
 
 ## Policies
 
