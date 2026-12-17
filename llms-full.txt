@@ -283,7 +283,7 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s 
   - Highlights: The child screen is pictures, sounds, and motion, with one short caption you can turn off; When play time is up, the album closes for a rest. No rewards, no streaks; Parent screen behind a gate, for photos, themes, and session length.
   - App Store: https://apps.apple.com/app/id6830694276
   - Google Play: https://play.google.com/store/apps/details?id=us.dnnr.mozzi
-- [절세권](https://dnnr.us/apps/aftertaxhome): Compare estimated taxes on a Korean apartment before you sell. (Android only.)
+- [절세권](https://dnnr.us/apps/aftertaxhome): Compare estimated taxes on a Korean apartment before you sell.
   - [한국어](https://dnnr.us/ko/apps/aftertaxhome): 아파트 양도세와 보유세 계산하기
   - 아파트를 검색해 예상 세액과 계산 근거를 살펴보고 매도 시점별 차이를 비교하세요.
   - Q: Can I compare possible sale dates for a Korean apartment? A: 절세권 estimates how taxes may vary by sale date using the property and details you enter.
@@ -292,6 +292,7 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s 
   - Q: 계산 결과가 실제 납부액인가요? A: 입력한 조건에 따른 추정치입니다. 표시된 법령 근거를 살펴보고 신고 전 세무 전문가와 확인하세요.
   - Search for a Korean apartment by name, review estimated capital gains and holding taxes, and compare possible sale dates. Check the assumptions and cited provisions before making a decision.
   - Highlights: Apartment search by name; Sale date comparisons; References to tax provisions.
+  - App Store: https://apps.apple.com/app/id6840550941
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.apt
   - Website: https://apt.dnnr.us/
 
