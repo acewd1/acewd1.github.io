@@ -455,21 +455,23 @@
     {
       "slug": "aftertaxhome",
       "name": "절세권",
-      "tagline": "Compare estimated taxes on a Korean apartment before you sell.",
-      "seo_title": "절세권 – Korean Apartment Tax Calculator",
-      "seo_description": "Estimate Korean apartment capital gains and holding taxes and compare sale dates with references to the relevant tax provisions.",
+      "tagline": "Calculate capital gains and holding taxes on a Korean apartment, with the law behind each line.",
+      "seo_title": "절세권 – Korean Apartment Capital Gains & Property Tax Calculator",
+      "seo_description": "Calculate Korean apartment capital gains tax, comprehensive real estate holding tax and property tax, with cited tax provisions and sale-date comparisons.",
       "category": "utility",
       "ios_id": "6840550941",
       "android_id": "tech.dnnr.apt",
       "site": "https://apt.dnnr.us/",
       "privacy_url": "https://apt.dnnr.us/privacy/",
       "deletion_url": "https://apt.dnnr.us/privacy/",
-      "description": "Search for a Korean apartment by name, review estimated capital gains and holding taxes, and compare possible sale dates. Check the assumptions and cited provisions before making a decision.",
+      "description": "절세권 calculates Korean capital gains tax (양도소득세) and holding taxes — comprehensive real estate holding tax (종합부동산세) and property tax (재산세) — for an apartment. Search a complex by name to fill in its official assessed value and recent sale prices, read the cited provisions of the Income Tax Act, Local Tax Act and Comprehensive Real Estate Holding Tax Act on each line, and compare how the tax changes by sale date. Estimates are for reference; confirm with a tax professional before filing.",
       "highlights": [
-        "Apartment search by name",
-        "Sale date comparisons",
-        "References to tax provisions"
-      ]
+        "Search an apartment by name",
+        "Capital gains, holding and property tax",
+        "Dates when the tax changes",
+        "Cited tax provisions"
+      ],
+      "schema_category": "FinanceApplication"
     }
   ]
 }

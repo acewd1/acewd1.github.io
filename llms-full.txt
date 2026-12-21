@@ -283,15 +283,21 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s 
   - Highlights: The child screen is pictures, sounds, and motion, with one short caption you can turn off; When play time is up, the album closes for a rest. No rewards, no streaks; Parent screen behind a gate, for photos, themes, and session length.
   - App Store: https://apps.apple.com/app/id6830694276
   - Google Play: https://play.google.com/store/apps/details?id=us.dnnr.mozzi
-- [절세권](https://dnnr.us/apps/aftertaxhome): Compare estimated taxes on a Korean apartment before you sell.
-  - [한국어](https://dnnr.us/ko/apps/aftertaxhome): 아파트 양도세와 보유세 계산하기
-  - 아파트를 검색해 예상 세액과 계산 근거를 살펴보고 매도 시점별 차이를 비교하세요.
-  - Q: Can I compare possible sale dates for a Korean apartment? A: 절세권 estimates how taxes may vary by sale date using the property and details you enter.
-  - Q: Are the estimates final tax bills? A: No. Review the cited provisions and confirm your situation with a qualified tax professional before filing.
-  - Q: 아파트를 팔 때 날짜별 양도세를 비교할 수 있나요? A: 아파트를 찾고 보유 정보를 입력하면 매도 시점에 따른 예상 세액 차이를 확인할 수 있습니다.
-  - Q: 계산 결과가 실제 납부액인가요? A: 입력한 조건에 따른 추정치입니다. 표시된 법령 근거를 살펴보고 신고 전 세무 전문가와 확인하세요.
-  - Search for a Korean apartment by name, review estimated capital gains and holding taxes, and compare possible sale dates. Check the assumptions and cited provisions before making a decision.
-  - Highlights: Apartment search by name; Sale date comparisons; References to tax provisions.
+- [절세권](https://dnnr.us/apps/aftertaxhome): Calculate capital gains and holding taxes on a Korean apartment, with the law behind each line.
+  - [한국어](https://dnnr.us/ko/apps/aftertaxhome): 아파트 양도세·종부세·재산세 계산기
+  - 절세권은 한국 아파트의 양도소득세와 보유세(종합부동산세·재산세)를 계산하는 무료 앱이에요. 단지 이름으로 찾으면 공시가격과 실거래가를 채워 넣고, 계산 줄마다 소득세법·지방세법·종합부동산세법 조문 근거를 보여 줘요. 보유·거주 기간이 차서 세금이 바뀌는 날을 짚어 주고, 여러 채라면 파는 순서도 견줘요.
+  - Q: What does 절세권 do? A: It calculates the capital gains tax you pay when you sell an apartment and the comprehensive real estate holding tax and property tax you pay while you own it. It is free on iPhone and Android, and there is no sign-up. There are ads at the bottom of the screen.
+  - Q: Does it account for the one-household one-house exemption, the temporary two-house rule and multi-home surcharges? A: Yes. It calculates them together with the long-term holding deduction. It also covers joint ownership, living abroad, homes received through reconstruction or redevelopment, and homes moved into after buying a pre-sale right.
+  - Q: Can I see when the capital gains tax changes depending on when I sell? A: It points out the dates when the tax changes because a holding or residence period is met. If you own several homes, it compares which order of selling costs less tax, and if you plan to buy a new home, it tells you by when to sell your current home and the acquisition tax on the new home.
+  - Q: Are the results the actual tax I will pay? A: They are reference calculations based on the conditions you enter. Review the legal provisions attached to each line, and consult a tax accountant before filing or deciding.
+  - Q: 절세권은 어떤 앱인가요? A: 아파트를 팔 때 내는 양도소득세와 가지고 있는 동안 내는 종합부동산세·재산세를 계산하는 앱이에요. iPhone과 Android에서 무료로 쓸 수 있고 회원 가입이 없어요. 화면 아래에 광고가 있어요.
+  - Q: 아파트 양도세를 계산하려면 무엇을 넣어야 하나요? A: 단지 이름으로 찾으면 공시가격과 요즘 실거래가를 앱이 채워 넣어요. 모르는 값은 어림해서 먼저 계산하고, 어림한 값은 따로 표시해요.
+  - Q: 1세대 1주택 비과세, 일시적 2주택, 다주택 중과도 따지나요? A: 네. 장기보유특별공제와 함께 따져 계산해요. 공동명의, 해외 거주, 재건축·재개발로 받은 집, 분양권을 사서 입주한 집도 다뤄요.
+  - Q: 언제 팔면 양도세가 달라지는지 알 수 있나요? A: 보유·거주 기간이 차서 세금이 바뀌는 날을 짚어 줘요. 여러 채라면 어떤 순서로 팔 때 세금이 적은지 견주고, 새 집을 살 계획이면 지금 집을 언제까지 팔아야 하는지와 새 집 취득세도 알려 줘요.
+  - Q: 계산 결과가 실제 납부액인가요? A: 입력한 조건에 따른 참고용 계산이에요. 계산 줄마다 붙은 법 조문 근거를 살펴보고, 신고·결정 전에 세무사와 상담하세요.
+  - Q: 어떤 자료로 계산하나요? A: 법제처 국가법령정보센터, 국토교통부 실거래가 공개시스템, 부동산 공시가격 알리미, 공공데이터포털 자료를 써요. 법이 바뀌는지 매주 확인해요. 절세권은 정부 기관과 관련이 없어요.
+  - 절세권 calculates Korean capital gains tax (양도소득세) and holding taxes — comprehensive real estate holding tax (종합부동산세) and property tax (재산세) — for an apartment. Search a complex by name to fill in its official assessed value and recent sale prices, read the cited provisions of the Income Tax Act, Local Tax Act and Comprehensive Real Estate Holding Tax Act on each line, and compare how the tax changes by sale date. Estimates are for reference; confirm with a tax professional before filing.
+  - Highlights: Search an apartment by name; Capital gains, holding and property tax; Dates when the tax changes; Cited tax provisions.
   - App Store: https://apps.apple.com/app/id6840550941
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.apt
   - Website: https://apt.dnnr.us/

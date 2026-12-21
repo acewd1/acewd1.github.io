@@ -63,8 +63,8 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s 
   - [한국어](https://dnnr.us/ko/apps/snappy): 영상에서 원하는 순간을 사진으로 저장하기
 - [Mozzi](https://dnnr.us/apps/mozzi): Toddler photo play: wipe the mist, peek, listen, draw. No ads, no accounts.
   - [한국어](https://dnnr.us/ko/apps/mozzi): 가족사진으로 즐기는 유아 놀이
-- [절세권](https://dnnr.us/apps/aftertaxhome): Compare estimated taxes on a Korean apartment before you sell.
-  - [한국어](https://dnnr.us/ko/apps/aftertaxhome): 아파트 양도세와 보유세 계산하기
+- [절세권](https://dnnr.us/apps/aftertaxhome): Calculate capital gains and holding taxes on a Korean apartment, with the law behind each line.
+  - [한국어](https://dnnr.us/ko/apps/aftertaxhome): 아파트 양도세·종부세·재산세 계산기
 
 ## Policies
 

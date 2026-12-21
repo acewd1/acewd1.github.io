@@ -183,6 +183,8 @@ CONTACT_DIALOG = f"""
 def layout(*, path, title, description, body, current="", head_extra="", lang="en", dialog=True):
     canonical = SITE + (path if path != "/index" else "/")
     full_title = title if title.startswith("DNNR Tech") else f"{title} — DNNR Tech"
+    if len(full_title) > 70:  # search-result limit: the page's own title matters more than the suffix
+        full_title = title
     cur = ' aria-current="page"'
     nav = [("/services", "Services", "services", ""), ("/apps", "Apps", "apps", ""), ("/support", "Support", "support", "hide-sm")]
     if lang == "ko":
@@ -683,7 +685,7 @@ def page_apps():
     ld = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1,
          "item": {"@type": "MobileApplication", "name": a["name"], "description": a["tagline"], "operatingSystem": os_list(a),
-                  "applicationCategory": CATS[a["category"]], "url": f"{SITE}/apps/{a['slug']}", "image": f"{SITE}/static/apps/{a['slug']}.png",
+                  "applicationCategory": a.get("schema_category", CATS[a["category"]]), "url": f"{SITE}/apps/{a['slug']}", "image": f"{SITE}/static/apps/{a['slug']}.png",
                   "sameAs": store_urls(a), "author": {"@type": "Organization", "name": "DNNR Tech"}}}
         for i, a in enumerate(APPS)]}
     body = f"""
@@ -854,12 +856,23 @@ def page_apps_ko():
                   body=body, head_extra=alternates("/apps"))
 
 
+def fit_description(text, suffix="", limit=160):
+    """Meta description within the search-result limit: drop the suffix first, then whole trailing sentences."""
+    if len(text + suffix) <= limit:
+        return text + suffix
+    sentences = re.split(r"(?<=[.!?]) ", text)
+    while len(sentences) > 1 and len(" ".join(sentences)) > limit:
+        sentences.pop()
+    return " ".join(sentences)
+
+
 def korean_detail(a, shots, app_ld):
     slug = a["slug"]
     path = "/apps/" + slug
     copy = SEARCH[slug]
     faq, faq_ld = app_questions(a, "ko")
     trail = [("홈", "/"), ("앱", "/ko/apps"), (a["name"], "/ko" + path)]
+    app_ld = {k: v for k, v in app_ld.items() if k != "featureList"}  # highlights are English only
     ld = [dict(app_ld, description=copy["lead"], url=SITE + "/ko" + path, inLanguage="ko"),
           breadcrumbs_ld(trail), faq_ld]
     privacy = a.get("privacy_url", "/ko/privacy-policy")
@@ -884,7 +897,7 @@ def korean_detail(a, shots, app_ld):
   <div class="shots{' wide' if shots and shot_height(slug, 1) < 360 else ''}" aria-label="앱 화면">{shots}</div>
 </div></section>"""
     return layout(path="/ko" + path, title=a["name"] + " – " + copy["title"], current="apps", lang="ko",
-                  description=copy["lead"], body=body, head_extra=alternates(path) + "\n" + json_scripts(ld))
+                  description=fit_description(copy["lead"]), body=body, head_extra=alternates(path) + "\n" + json_scripts(ld))
 
 
 def json_scripts(objects):
@@ -909,7 +922,8 @@ def page_app_detail(a, lang="en"):
     ld = [
         {"@context": "https://schema.org", "@type": "MobileApplication", "name": a["name"], "description": a["description"],
          "url": SITE + path, "image": f"{SITE}/static/apps/{a['slug']}.png", "operatingSystem": os_list(a),
-         "applicationCategory": CATS[a["category"]], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+         "applicationCategory": a.get("schema_category", CATS[a["category"]]),
+         **({"featureList": a["highlights"]} if a.get("schema_category") else {}), "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
          "installUrl": store_urls(a), "sameAs": store_urls(a),
          "author": {"@type": "Organization", "name": "DNNR Tech", "url": SITE}},
         breadcrumbs_ld(trail),
@@ -960,7 +974,7 @@ def page_app_detail(a, lang="en"):
   </div>
 </section>"""
     return layout(path=path, title=a.get("seo_title") or f"{a['name']} — {a['tagline'].rstrip('.')}", current="apps",
-                  description=f"{a.get('seo_description') or a['description']} For {os_names(a)}.",
+                  description=fit_description(a.get('seo_description') or a['description'], f" For {os_names(a)}."),
                   body=body, head_extra=alternates(path) + "\n" + json_scripts(ld))
 
 

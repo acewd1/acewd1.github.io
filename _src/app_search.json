@@ -536,26 +536,50 @@
     ]
   },
   "aftertaxhome": {
-    "title": "아파트 양도세와 보유세 계산하기",
-    "lead": "아파트를 검색해 예상 세액과 계산 근거를 살펴보고 매도 시점별 차이를 비교하세요.",
+    "title": "아파트 양도세·종부세·재산세 계산기",
+    "lead": "절세권은 한국 아파트의 양도소득세와 보유세(종합부동산세·재산세)를 계산하는 무료 앱이에요. 단지 이름으로 찾으면 공시가격과 실거래가를 채워 넣고, 계산 줄마다 소득세법·지방세법·종합부동산세법 조문 근거를 보여 줘요. 보유·거주 기간이 차서 세금이 바뀌는 날을 짚어 주고, 여러 채라면 파는 순서도 견줘요.",
     "en": [
       [
-        "Can I compare possible sale dates for a Korean apartment?",
-        "절세권 estimates how taxes may vary by sale date using the property and details you enter."
+        "What does 절세권 do?",
+        "It calculates the capital gains tax you pay when you sell an apartment and the comprehensive real estate holding tax and property tax you pay while you own it. It is free on iPhone and Android, and there is no sign-up. There are ads at the bottom of the screen."
       ],
       [
-        "Are the estimates final tax bills?",
-        "No. Review the cited provisions and confirm your situation with a qualified tax professional before filing."
+        "Does it account for the one-household one-house exemption, the temporary two-house rule and multi-home surcharges?",
+        "Yes. It calculates them together with the long-term holding deduction. It also covers joint ownership, living abroad, homes received through reconstruction or redevelopment, and homes moved into after buying a pre-sale right."
+      ],
+      [
+        "Can I see when the capital gains tax changes depending on when I sell?",
+        "It points out the dates when the tax changes because a holding or residence period is met. If you own several homes, it compares which order of selling costs less tax, and if you plan to buy a new home, it tells you by when to sell your current home and the acquisition tax on the new home."
+      ],
+      [
+        "Are the results the actual tax I will pay?",
+        "They are reference calculations based on the conditions you enter. Review the legal provisions attached to each line, and consult a tax accountant before filing or deciding."
       ]
     ],
     "ko": [
       [
-        "아파트를 팔 때 날짜별 양도세를 비교할 수 있나요?",
-        "아파트를 찾고 보유 정보를 입력하면 매도 시점에 따른 예상 세액 차이를 확인할 수 있습니다."
+        "절세권은 어떤 앱인가요?",
+        "아파트를 팔 때 내는 양도소득세와 가지고 있는 동안 내는 종합부동산세·재산세를 계산하는 앱이에요. iPhone과 Android에서 무료로 쓸 수 있고 회원 가입이 없어요. 화면 아래에 광고가 있어요."
+      ],
+      [
+        "아파트 양도세를 계산하려면 무엇을 넣어야 하나요?",
+        "단지 이름으로 찾으면 공시가격과 요즘 실거래가를 앱이 채워 넣어요. 모르는 값은 어림해서 먼저 계산하고, 어림한 값은 따로 표시해요."
+      ],
+      [
+        "1세대 1주택 비과세, 일시적 2주택, 다주택 중과도 따지나요?",
+        "네. 장기보유특별공제와 함께 따져 계산해요. 공동명의, 해외 거주, 재건축·재개발로 받은 집, 분양권을 사서 입주한 집도 다뤄요."
+      ],
+      [
+        "언제 팔면 양도세가 달라지는지 알 수 있나요?",
+        "보유·거주 기간이 차서 세금이 바뀌는 날을 짚어 줘요. 여러 채라면 어떤 순서로 팔 때 세금이 적은지 견주고, 새 집을 살 계획이면 지금 집을 언제까지 팔아야 하는지와 새 집 취득세도 알려 줘요."
       ],
       [
         "계산 결과가 실제 납부액인가요?",
-        "입력한 조건에 따른 추정치입니다. 표시된 법령 근거를 살펴보고 신고 전 세무 전문가와 확인하세요."
+        "입력한 조건에 따른 참고용 계산이에요. 계산 줄마다 붙은 법 조문 근거를 살펴보고, 신고·결정 전에 세무사와 상담하세요."
+      ],
+      [
+        "어떤 자료로 계산하나요?",
+        "법제처 국가법령정보센터, 국토교통부 실거래가 공개시스템, 부동산 공시가격 알리미, 공공데이터포털 자료를 써요. 법이 바뀌는지 매주 확인해요. 절세권은 정부 기관과 관련이 없어요."
       ]
     ]
   }
