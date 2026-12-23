@@ -1150,7 +1150,9 @@ def page_404():
 def sitemap():
     paths = (["/", "/services"] + [f"/services/{sv['slug']}" for sv in SERVICES] + ["/apps"] + [f"/apps/{a['slug']}" for a in APPS]
              + ["/ko/apps"] + [f"/ko/apps/{a['slug']}" for a in APPS]
-             + ["/contact", "/support", "/delete-account", "/privacy-policy", "/terms", "/academic_cv_support"])
+             + ["/contact", "/support", "/delete-account", "/privacy-policy", "/terms", "/academic_cv_support",
+                # YoungCha has its own policy pages, kept by hand (source: the SeniorExercise repo, docs/store/site)
+                "/youngcha-privacy", "/ko/youngcha-privacy"])
     today = date.today().isoformat()
     urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod></url>" for p in paths)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n'
