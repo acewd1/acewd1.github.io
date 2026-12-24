@@ -877,7 +877,6 @@ def korean_detail(a, shots, app_ld):
           breadcrumbs_ld(trail), faq_ld]
     privacy = a.get("privacy_url", "/ko/privacy-policy")
     deletion = a.get("deletion_url", "/ko/delete-account")
-    shots = shots.replace(" screenshot ", " 화면 ")
     body = f"""
 <div class="container"><div class="doc-hero detail-hero">
   {crumbs(trail)}<a href="{path}" lang="en" hreflang="en">English</a>
@@ -906,8 +905,12 @@ def json_scripts(objects):
 
 def page_app_detail(a, lang="en"):
     path = f"/apps/{a['slug']}"
-    shots = "".join(f'<img src="/static/apps/shots/{a["slug"]}-{i}.jpg{'?v=' + a['shots_v'] if a.get('shots_v') else ''}" alt="{e(a["name"])} screenshot {i}" width="360" height="{shot_height(a["slug"], i)}" loading="lazy">'
-                    for i in (1, 2, 3) if (ROOT / "static" / "apps" / "shots" / f"{a['slug']}-{i}.jpg").exists())
+    # Korean page uses {slug}-ko-N.jpg when the app has them; "shots_alt" gives real alt text per language.
+    shots_dir = ROOT / "static" / "apps" / "shots"
+    shot_slug = a["slug"] + "-ko" if lang == "ko" and (shots_dir / f"{a['slug']}-ko-1.jpg").exists() else a["slug"]
+    shot_alt = a.get("shots_alt", {}).get(lang) or [f"{a['name']} {'화면' if lang == 'ko' else 'screenshot'} {i}" for i in (1, 2, 3)]
+    shots = "".join(f'<img src="/static/apps/shots/{shot_slug}-{i}.jpg{'?v=' + a['shots_v'] if a.get('shots_v') else ''}" alt="{e(shot_alt[i - 1])}" width="360" height="{shot_height(shot_slug, i)}" loading="lazy">'
+                    for i in (1, 2, 3) if (shots_dir / f"{shot_slug}-{i}.jpg").exists())
     more = [x for x in APPS if x["slug"] != a["slug"] and x["category"] == a["category"]][:3]
     if len(more) < 3:
         more += [x for x in APPS if x["slug"] != a["slug"] and x not in more][: 3 - len(more)]

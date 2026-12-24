@@ -330,6 +330,19 @@
     },
     {
       "slug": "vibin",
+      "shots_v": "2026-12-24",
+      "shots_alt": {
+        "en": [
+          "Vibin result card: Practical Leader, shared by 8.7% of people, based on a US sample",
+          "Vibin attachment style test, question 1 of 8 with three answers",
+          "Vibin This or That tab with daily questions to vote on"
+        ],
+        "ko": [
+          "Vibin 결과 카드: 실용적 리더, 같은 유형 8.7%, 미국 표본 기준",
+          "Vibin 애착 유형 테스트 8문항 중 첫 질문과 답 3개",
+          "Vibin 밸런스 탭에서 매일 투표하는 질문"
+        ]
+      },
       "name": "Vibin",
       "tagline": "Quick personality tests, love compatibility, and daily polls to share.",
       "seo_title": "Vibin: Personality Test, Love Quiz & Polls",
