@@ -220,8 +220,8 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s 
   - Q: How do I share a quiz result? A: Finish a quiz and share its poster-style result card with friends.
   - Q: 친구와 어떤 테스트를 해 볼 수 있나요? A: 애착 유형과 연애 성향, 소통 방식 테스트를 해 보고 매일 바뀌는 양자택일 투표에도 참여해 보세요.
   - Q: 결과를 어떻게 공유하나요? A: 테스트가 끝나면 포스터 형태의 결과 카드를 친구에게 보낼 수 있어요.
-  - Vibin is a personality test and quiz app: quick tests on social style, love style, attachment, communication, and culture, plus daily this-or-that polls. Every result shows how rare your type is worldwide and which celebrities share it, then becomes a poster-style card you can share with friends.
-  - Highlights: 14+ personality, love, and culture tests; World rarity and celebrity matches for every result; Daily polls and shareable result cards.
+  - Vibin is a personality test and quiz app: quick tests on social style, love style, attachment, communication, and culture, plus daily this-or-that polls. Results show about how many people share your type, and which celebrities share it, then become a poster-style card you can share with friends.
+  - Highlights: 14+ personality, love, and culture tests; Type rarity and celebrity matches; Daily polls and shareable result cards.
   - App Store: https://apps.apple.com/app/id6778024918
   - Google Play: https://play.google.com/store/apps/details?id=world.vibin.mobile
   - Website: https://vibin.world
