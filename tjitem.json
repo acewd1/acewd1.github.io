@@ -1,31 +1,13 @@
 {
-  "last_updated": "2026-12-25T08:00:00.022Z",
+  "last_updated": "2026-12-26T08:00:00.044Z",
   "categories": {
     "Food": {
       "popular": [
         {
-          "name": "Duchess Potatoes",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20602/84764.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/duchess-potatoes-084764",
-          "price": "2.49"
-        },
-        {
-          "name": "Chocolat Glacé Frozen Dessert",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20604/84783.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/chocolat-glace-frozen-dessert-084783",
-          "price": "3.99"
-        },
-        {
-          "name": "Jingle Jangle",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/51324.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/jingle-jangle-051324",
-          "price": "9.99"
-        },
-        {
-          "name": "Gingerbread House Kit",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/11692.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/gingerbread-house-kit-011692",
-          "price": "9.99"
+          "name": "Herb Seasoned Brined Bone In Half Turkey",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20802/79208.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/herb-seasoned-brined-bone-in-half-turkey-079208",
+          "price": "5.49"
         },
         {
           "name": "Chili & Lime Flavored Rolled Corn Tortilla Chips",
@@ -34,22 +16,40 @@
           "price": "2.99"
         },
         {
-          "name": "Brownie Truffle Baking Mix",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20905/16439.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/brownie-truffle-baking-mix-016439",
-          "price": "3.99"
-        },
-        {
           "name": "Fully Cooked Spiral Sliced Uncured Half Ham",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20801/75337.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/fully-cooked-spiral-sliced-uncured-half-ham-075337",
           "price": "6.49"
         },
         {
-          "name": "Herb Seasoned Brined Bone In Half Turkey",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20802/79208.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/herb-seasoned-brined-bone-in-half-turkey-079208",
-          "price": "5.49"
+          "name": "Duchess Potatoes",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20602/84764.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/duchess-potatoes-084764",
+          "price": "2.49"
+        },
+        {
+          "name": "Jingle Jangle",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/51324.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/jingle-jangle-051324",
+          "price": "9.99"
+        },
+        {
+          "name": "Brownie Truffle Baking Mix",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20905/16439.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/brownie-truffle-baking-mix-016439",
+          "price": "3.99"
+        },
+        {
+          "name": "Chocolat Glacé Frozen Dessert",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20604/84783.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/chocolat-glace-frozen-dessert-084783",
+          "price": "3.99"
+        },
+        {
+          "name": "4 Chocolate Croissants",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20604/91087.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/4-chocolate-croissants-091087",
+          "price": "5.99"
         }
       ],
       "whats_new": [
