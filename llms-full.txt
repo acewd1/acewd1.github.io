@@ -72,12 +72,16 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s 
 - [StampRescue](https://dnnr.us/apps/stamprescue): National park stamps nearby, and a park journal that fills itself. AI: Privacy-first, on-device intelligence mines the location and time data in your photo library to reconstruct every park you've visited, with no uploads, and connects travelers through a location-based community.
   - [한국어](https://dnnr.us/ko/apps/stamprescue): 미국 국립공원 스탬프 위치 찾기
   - 주변 국립공원과 스탬프를 찍을 곳을 찾고 여행 사진으로 방문 기록을 남겨 보세요.
-  - Q: Where can I get a national park passport stamp? A: StampRescue shows nearby stamp stations, parks and monuments so you can plan a stop.
-  - Q: Can I add past park visits from photos? A: Yes. StampRescue scans photos on your phone to match past visits to parks.
-  - Q: 국립공원 스탬프는 어디에서 찍나요? A: 주변 공원과 기념지의 스탬프 위치를 지도에서 찾아 방문 경로를 정할 수 있어요.
-  - Q: 예전에 간 공원도 기록할 수 있나요? A: 휴대폰에서 여행 사진을 분석해 사진과 일치하는 공원을 찾아 줍니다.
-  - StampRescue finds national parks, monuments, and passport stamp stations near you, and turns the photos you already took into a record of every park you've visited.
-  - Highlights: Nearby stamp stations; Park history from your photos, on device; Trip planning.
+  - Q: Where can I get a national park passport stamp? A: Usually at a visitor center or park store. StampRescue maps more than 1,000 stamp locations across over 400 national parks, monuments and historic sites, and shows the ones nearest you.
+  - Q: Can I add past park visits from photos? A: Yes. StampRescue matches photos on your phone to parks and dates. The photos it scans are not uploaded.
+  - Q: Is Chiricahua, the newest National Park, in the app? A: Yes. Chiricahua in Arizona became a National Park in October 2026. Its park page and stamp station are in StampRescue.
+  - Q: Is StampRescue an official National Park Service app? A: No. It is an independent app, free with ads, and it needs no account.
+  - Q: 국립공원 스탬프는 어디에서 찍나요? A: 보통 공원 방문자 센터나 기념품점에서 찍습니다. StampRescue는 국립공원·기념물·사적지 400여 곳의 스탬프 위치 1,000여 개를 지도에 보여 줍니다.
+  - Q: 예전에 간 공원도 기록할 수 있나요? A: 네. 휴대폰 안에서 여행 사진을 공원·날짜와 맞춰 봅니다. 스캔하는 사진은 업로드하지 않습니다.
+  - Q: 새로 지정된 치리카후아 국립공원도 있나요? A: 네. 애리조나의 치리카후아는 2026년 10월 국립공원이 되었고, 공원 정보와 스탬프 위치가 앱에 있습니다.
+  - Q: 미국 국립공원관리청 공식 앱인가요? A: 아니요. 독립적으로 만든 앱입니다. 광고가 있는 무료 앱이고 계정은 필요 없습니다.
+  - StampRescue is a national park passport stamp finder and park visit tracker. It maps more than 1,000 stamp locations at national parks, monuments, and historic sites, and turns the photos you already took into a journal of every park you've visited.
+  - Highlights: Nearby stamp stations; Park history from your photos, on device; National park checklist.
   - App Store: https://apps.apple.com/app/id6775184084
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.npstamps
 - [Golf Passport](https://dnnr.us/apps/golf-passport): Find courses anywhere and let your rounds log themselves. AI: Privacy-first, on-device intelligence reconstructs every course you've played from the location data in your photos, with no uploads, and connects golfers through a course-by-course community.

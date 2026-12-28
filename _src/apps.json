@@ -95,16 +95,16 @@
       "slug": "stamprescue",
       "name": "StampRescue",
       "tagline": "National park stamps nearby, and a park journal that fills itself.",
-      "seo_title": "StampRescue: National Park Stamps & Park Journal",
+      "seo_title": "StampRescue: National Park Passport Stamps & Tracker",
       "seo_description": "Find national park passport stamp stations nearby and turn your photos into a journal of every park you've visited.",
       "category": "travel",
       "ios_id": "6775184084",
       "android_id": "tech.dnnr.npstamps",
-      "description": "StampRescue finds national parks, monuments, and passport stamp stations near you, and turns the photos you already took into a record of every park you've visited.",
+      "description": "StampRescue is a national park passport stamp finder and park visit tracker. It maps more than 1,000 stamp locations at national parks, monuments, and historic sites, and turns the photos you already took into a journal of every park you've visited.",
       "highlights": [
         "Nearby stamp stations",
         "Park history from your photos, on device",
-        "Trip planning"
+        "National park checklist"
       ],
       "ai": "Private on-device AI",
       "ai_story": "Privacy-first, on-device intelligence mines the location and time data in your photo library to reconstruct every park you've visited, with no uploads, and connects travelers through a location-based community."
