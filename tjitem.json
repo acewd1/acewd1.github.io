@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T08:00:00.091Z",
+  "last_updated": "2026-12-31T08:00:00.104Z",
   "categories": {
     "Food": {
       "popular": [
@@ -54,6 +54,12 @@
       ],
       "whats_new": [
         {
+          "name": "Big Sky® Mints Wintergreen",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/86206.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/big-sky-mints-wintergreen-086206",
+          "price": "1.79"
+        },
+        {
           "name": "Ramen Broth",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20908/80597.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/ramen-broth-080597",
@@ -94,15 +100,15 @@
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20908/83111.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/seafood-broth-083111",
           "price": "2.99"
-        },
-        {
-          "name": "Braised Beef with Demi-Glace",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20503/83845.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/braised-beef-with-demi-glace-083845",
-          "price": "17.99"
         }
       ],
       "going_fast": [
+        {
+          "name": "Big Sky® Mints Wintergreen",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/86206.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/big-sky-mints-wintergreen-086206",
+          "price": "1.79"
+        },
         {
           "name": "Fruit Paste Trio",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21003/85166.png/jcr:content/renditions/cq5dam.web.1280.1280",
@@ -144,64 +150,58 @@
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20901/83235.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/organic-italian-gomitoni-pasta-083235",
           "price": "2.49"
-        },
-        {
-          "name": "Caramelized Onions",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20902/84579.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/caramelized-onions-084579",
-          "price": "3.49"
         }
       ]
     },
     "Beverage": {
       "popular": [
         {
-          "name": "Henry Hotspur's Hard Pressed for Cider",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m306/beer/75114.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/henry-hotspurs-hard-pressed-for-cider-175114",
-          "price": "8.49"
+          "name": "Organic Pomegranate Twist Drink Mixer",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m301/84839.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/organic-pomegranate-twist-drink-mixer-084839",
+          "price": "3.99"
         },
         {
-          "name": "Josephsbrau Hefeweizen",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m306/beer/75189.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/josephsbrau-hefeweizen-175189",
-          "price": "6.49"
+          "name": "100% Kona Coffee",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m304/84849.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/100-kona-coffee-084849",
+          "price": "27.99"
         },
         {
-          "name": "Charles Shaw Red Blend",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m306/wine/64259.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/charles-shaw-red-blend-064259",
-          "price": "3.49"
+          "name": "Henri Laffard Grand Reserve Brut Champagne",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m306/wine/80862.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/henri-laffard-grand-reserve-brut-champagne-080862",
+          "price": "26.99"
         },
         {
-          "name": "Moon X Pinot Noir",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m306/wine/57636.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/moon-x-pinot-noir-057636",
-          "price": "6.99"
+          "name": "Winter Wake Up Tea",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m304/61176.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/winter-wake-up-tea-061176",
+          "price": "2.79"
         },
         {
-          "name": "Reserve Meritage Paso Robles 2023 Red Wine",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m306/wine/83106.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/reserve-meritage-paso-robles-2023-red-wine-083106",
-          "price": "9.99"
+          "name": "Drinking Chocolate",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m304/81518.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/drinking-chocolate-081518",
+          "price": "5.99"
         },
         {
-          "name": "Italian Roast Ground Espresso",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m304/68639.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/italian-roast-ground-espresso-068639",
-          "price": "7.99"
-        },
-        {
-          "name": "Cold Brew Coffee",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m301/80233.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/cold-brew-coffee-080233",
-          "price": "3.49"
+          "name": "La Burgondie Crémant de Bourgogne",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m306/wine/58288.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/la-burgondie-cremant-de-bourgogne-058288",
+          "price": "11.99"
         },
         {
           "name": "Organic Hot Cocoa Mix",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m304/50256.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/organic-hot-cocoa-mix-050256",
           "price": "4.29"
+        },
+        {
+          "name": "Cold Brew Coffee",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m301/80233.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/cold-brew-coffee-080233",
+          "price": "3.49"
         }
       ],
       "whats_new": [
@@ -314,6 +314,18 @@
           "price": "7.99"
         },
         {
+          "name": "Dozen Red Roses",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m4/62535.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/dozen-red-roses-062535",
+          "price": "10.99"
+        },
+        {
+          "name": "Seasonal Bouquet, Large",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m4/67425.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/seasonal-bouquet-large-067425",
+          "price": "14.99"
+        },
+        {
           "name": "Eucalyptus",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m4/81022.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/eucalyptus-081022",
@@ -326,34 +338,22 @@
           "price": "7.99"
         },
         {
+          "name": "Hydrangea 3-stem",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m4/62676.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/hydrangea-3-stem-062676",
+          "price": "6.99"
+        },
+        {
           "name": "Peonies - 5 Stems",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m4/41580.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/peonies-5-stems-041580",
           "price": "9.99"
         },
         {
-          "name": "Dozen Red Roses",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m4/62535.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/dozen-red-roses-062535",
-          "price": "10.99"
-        },
-        {
-          "name": "Petite Bouquet",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m4/58308.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/petite-bouquet-058308",
-          "price": "4.99"
-        },
-        {
-          "name": "Seasonal Bouquet, Large",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m4/67425.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/seasonal-bouquet-large-067425",
-          "price": "14.99"
-        },
-        {
-          "name": "Hydrangea 3-stem",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m4/62676.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/hydrangea-3-stem-062676",
-          "price": "6.99"
+          "name": "Seasonal Bouquet",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m4/67424.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/seasonal-bouquet-067424",
+          "price": "7.99"
         }
       ],
       "whats_new": [
@@ -510,6 +510,12 @@
       ],
       "whats_new": [
         {
+          "name": "Creamy Hydrating Body Wash",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/85584.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/creamy-hydrating-body-wash-085584",
+          "price": "4.99"
+        },
+        {
           "name": "Radiant Body Oil",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/85240.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/radiant-body-oil-085240",
@@ -550,16 +556,16 @@
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/82604.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/favorite-cork-puller-082604",
           "price": "1.99"
-        },
-        {
-          "name": "Tangerine Large Reusable Insulated Bag",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/84962.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/tangerine-large-reusable-insulated-bag-084962",
-          "price": "8.99"
         }
       ],
       "going_fast": [
         {
+          "name": "Creamy Hydrating Body Wash",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/85584.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/creamy-hydrating-body-wash-085584",
+          "price": "4.99"
+        },
+        {
           "name": "Radiant Body Oil",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/85240.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/radiant-body-oil-085240",
@@ -600,12 +606,6 @@
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/82604.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/favorite-cork-puller-082604",
           "price": "1.99"
-        },
-        {
-          "name": "Tangerine Large Reusable Insulated Bag",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/84962.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/tangerine-large-reusable-insulated-bag-084962",
-          "price": "8.99"
         }
       ]
     }
