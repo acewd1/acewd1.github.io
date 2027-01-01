@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T08:00:00.104Z",
+  "last_updated": "2027-01-01T08:00:00.241Z",
   "categories": {
     "Food": {
       "popular": [
@@ -16,40 +16,40 @@
           "price": "13.99"
         },
         {
+          "name": "Trader Jaques' La Fondue",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20204/95511.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/trader-jaques-la-fondue-095511",
+          "price": "8.99"
+        },
+        {
+          "name": "Vietnamese Pho",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20901/81875.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/vietnamese-pho-081875",
+          "price": "3.99"
+        },
+        {
+          "name": "Dark Chocolate Ganache Mini Sheet Cake",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20105/53843.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/dark-chocolate-ganache-mini-sheet-cake-053843",
+          "price": "5.99"
+        },
+        {
           "name": "Ramen Broth",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20908/80597.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/ramen-broth-080597",
           "price": "2.79"
         },
         {
+          "name": "Plain Pizza Dough",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20503/92334.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/plain-pizza-dough-092334",
+          "price": "1.69"
+        },
+        {
           "name": "Chili & Lime Flavored Rolled Corn Tortilla Chips",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21001/61420.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/chili-lime-flavored-rolled-corn-tortilla-chips-061420",
           "price": "2.99"
-        },
-        {
-          "name": "Dark Chocolate Covered Scandinavian Favorites",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/85439.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/dark-chocolate-covered-scandinavian-favorites-085439",
-          "price": "3.99"
-        },
-        {
-          "name": "Braised Beef with Demi-Glace",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20503/83845.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/braised-beef-with-demi-glace-083845",
-          "price": "17.99"
-        },
-        {
-          "name": "Caramelized Onions",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20902/84579.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/caramelized-onions-084579",
-          "price": "3.49"
-        },
-        {
-          "name": "Mandarin Orange Chicken",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20602/66563.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/mandarin-orange-chicken-066563",
-          "price": "5.49"
         }
       ],
       "whats_new": [
@@ -104,6 +104,24 @@
       ],
       "going_fast": [
         {
+          "name": "Organic Sour Apple Fruit Leather Wrap",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21003/86047.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/organic-sour-apple-fruit-leather-wrap-086047",
+          "price": "0.49"
+        },
+        {
+          "name": "Organic Triple Seed Blend",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20907/83467.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/organic-triple-seed-blend-083467",
+          "price": "5.49"
+        },
+        {
+          "name": "Powdered Sugar Mini Donuts",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20105/83861.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/powdered-sugar-mini-donuts-083861",
+          "price": "4.49"
+        },
+        {
           "name": "Big Sky® Mints Wintergreen",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/86206.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/big-sky-mints-wintergreen-086206",
@@ -132,24 +150,6 @@
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20504/85554.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/double-chocolate-cookie-dough-085554",
           "price": "5.49"
-        },
-        {
-          "name": "Dark Chocolate Covered Scandinavian Favorites",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m21002/85439.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/dark-chocolate-covered-scandinavian-favorites-085439",
-          "price": "3.99"
-        },
-        {
-          "name": "Herbs de Provence",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20906/84475.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/herbs-de-provence-084475",
-          "price": "1.99"
-        },
-        {
-          "name": "Organic Italian Gomitoni Pasta",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m20901/83235.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/organic-italian-gomitoni-pasta-083235",
-          "price": "2.49"
         }
       ]
     },
@@ -466,16 +466,28 @@
           "price": "2.99"
         },
         {
-          "name": "Radiant Body Oil",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/85240.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/radiant-body-oil-085240",
-          "price": "6.99"
+          "name": "Creamy Hydrating Body Wash",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/85584.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/creamy-hydrating-body-wash-085584",
+          "price": "4.99"
         },
         {
           "name": "Jewel Tone Large Canvas Bag",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/85341.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/jewel-tone-large-canvas-bag-085341",
           "price": "4.99"
+        },
+        {
+          "name": "Radiant Body Oil",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/85240.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/radiant-body-oil-085240",
+          "price": "6.99"
+        },
+        {
+          "name": "Milky Hydrating Bi-Phase Face Mist",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/85224.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/milky-hydrating-bi-phase-face-mist-085224",
+          "price": "6.99"
         },
         {
           "name": "Bergamot & Vetiver Scented Ultra Moisturizing Hand Cream",
@@ -490,22 +502,10 @@
           "price": "9.99"
         },
         {
-          "name": "Milky Hydrating Bi-Phase Face Mist",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/85224.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/milky-hydrating-bi-phase-face-mist-085224",
-          "price": "6.99"
-        },
-        {
           "name": "Mini Canvas Tote Bag",
           "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/76747.png/jcr:content/renditions/cq5dam.web.1280.1280",
           "product_url": "https://www.traderjoes.com/home/products/pdp/mini-canvas-tote-bag-076747",
           "price": "2.99"
-        },
-        {
-          "name": "Ultra Moisturizing Hand Cream",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/54571.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/ultra-moisturizing-hand-cream-054571",
-          "price": "4.99"
         }
       ],
       "whats_new": [
@@ -534,16 +534,16 @@
           "price": "4.99"
         },
         {
-          "name": "Jewel Tone Mini Canvas Tote Bags",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/85339.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/jewel-tone-mini-canvas-tote-bags-085339",
-          "price": "2.99"
+          "name": "Fearless Flyer Rusable Bag",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/85560.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/fearless-flyer-rusable-bag-085560",
+          "price": "0.99"
         },
         {
-          "name": "Jewel Tone Large Canvas Bag",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/85341.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/jewel-tone-large-canvas-bag-085341",
-          "price": "4.99"
+          "name": "Pomegranate Spritz Scented Foaming Hand Soap",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m502/85987.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/pomegranate-spritz-scented-foaming-hand-soap-085987",
+          "price": "2.99"
         },
         {
           "name": "Vitamin E Oil Blend",
@@ -552,10 +552,10 @@
           "price": "3.99"
         },
         {
-          "name": "Favorite Cork Puller",
-          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/82604.png/jcr:content/renditions/cq5dam.web.1280.1280",
-          "product_url": "https://www.traderjoes.com/home/products/pdp/favorite-cork-puller-082604",
-          "price": "1.99"
+          "name": "Jewel Tone Mini Canvas Tote Bags",
+          "image_url": "https://www.traderjoes.com/content/dam/trjo/products/m501/85339.png/jcr:content/renditions/cq5dam.web.1280.1280",
+          "product_url": "https://www.traderjoes.com/home/products/pdp/jewel-tone-mini-canvas-tote-bags-085339",
+          "price": "2.99"
         }
       ],
       "going_fast": [
