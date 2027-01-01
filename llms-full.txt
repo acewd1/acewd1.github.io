@@ -242,15 +242,15 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s 
   - Good to know: Free with ads. An optional Ad-Free subscription turns the ads off; every feature is free without it. iPhone (iOS 15 or later) and Android (7.0 or later). Available in 8 languages: English, Korean, Japanese, Chinese, Spanish, French, German, Portuguese. Processing time depends on your phone. On older phones it can take about 3.5 times the video's length (a 10-minute video ≈ 35 minutes). The stronger second pass, Find more voices, can take about 11 times the video's length. Keep the app open and the screen on while it runs. Works offline with no account. Videos never leave the phone. Made for talking in real-world footage such as travel, nature and city walks. It does not edit music tracks.
   - App Store: https://apps.apple.com/app/id6806716276
   - Google Play: https://play.google.com/store/apps/details?id=tech.dnnr.removevoice
-- [Globalist Notes](https://dnnr.us/apps/globalist-notes): Real Hyatt stays, documented: suites, lounges, breakfast, and fees. AI: A multimodal AI content pipeline describes stay photos and videos, indexes every hotel note for semantic search, and applies LLM trust & safety to community comments.
-  - [한국어](https://dnnr.us/ko/apps/globalist-notes): 하얏트 호텔 숙박 후기와 혜택 확인
-  - 실제 투숙 사진과 후기로 조식, 라운지, 객실 업그레이드 사례를 살펴보세요.
+- [Globalist Notes](https://dnnr.us/apps/globalist-notes): Hotel check-in benefit checklist for elite members. Works offline. AI: A multimodal AI content pipeline describes stay photos and videos, indexes every hotel note for semantic search, and applies LLM trust & safety to community comments.
+  - [한국어](https://dnnr.us/ko/apps/globalist-notes): 엘리트 회원을 위한 호텔 체크인 혜택 체크리스트
+  - Globalist Notes는 호텔 엘리트 회원을 위한 체크인 도우미입니다. 숙박하시는 호텔을 선택하시면, 앱이 프런트 데스크에 요청할 혜택 목록을 만들어 드립니다. 실제 투숙 기록에 따라 어떤 혜택이 제공되었는지도 확인할 수 있습니다.
   - Q: How can I check a Hyatt lounge before booking? A: Look up the hotel in Globalist Notes for stay reports, photos, lounge food and reported hours.
   - Q: Does a past suite upgrade guarantee one for my stay? A: No. Reports describe individual stays. Confirm current benefits and availability with the hotel.
   - Q: 예약 전에 라운지 음식과 운영 시간을 알 수 있나요? A: 호텔별 투숙 후기에 기록된 음식 사진과 운영 시간을 확인하세요. 현재 운영 시간은 호텔에 문의하세요.
   - Q: 후기와 같은 객실 업그레이드를 받을 수 있나요? A: 후기는 개별 숙박 사례입니다. 적용 혜택과 객실 상황은 호텔에 확인하세요.
-  - Globalist Notes helps travelers understand what to expect before booking a Hyatt hotel, choosing a premium room, or paying for lounge access. Built from real stays through a Globalist perspective, it documents suite upgrades, lounge food and hours, breakfast, resort fees, parking, pools, and practical stay notes, with photos and videos.
-  - Highlights: Suite upgrades and lounge details from real stays; Breakfast, resort fee, parking, and pool notes; Save hotels and compare before you book.
+  - Globalist Notes is a check-in companion for hotel elite members. Pick the hotel you are staying at and the app builds a checklist of the benefits to ask for at the front desk, with what was actually received there on documented stays. Globalist Notes is an independent app. It is not affiliated with, endorsed by, or sponsored by Hyatt Hotels Corporation, and it does not connect to any hotel account.
+  - Highlights: A short list of what to ask for: room or suite upgrade, club lounge, breakfast, late checkout, parking and resort fee waivers; Mark each benefit as received, not received, or skipped; Compare up to three hotels, differences first.
   - App Store: https://apps.apple.com/app/id6775186859
   - Google Play: https://play.google.com/store/apps/details?id=com.globalistnotes.mobile
   - Website: https://globalistnotes.com

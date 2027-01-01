@@ -397,20 +397,20 @@
     {
       "slug": "globalist-notes",
       "name": "Globalist Notes",
-      "tagline": "Real Hyatt stays, documented: suites, lounges, breakfast, and fees.",
-      "seo_title": "Globalist Notes: Hyatt Stay Reviews & Lounge Notes",
-      "seo_description": "See what Globalist benefits looked like at real Hyatt stays: suite upgrades, lounge access, breakfast, resort fees, and parking.",
+      "tagline": "Hotel check-in benefit checklist for elite members. Works offline.",
+      "seo_title": "Globalist Notes: Hotel Perks & Check-in Checklist",
+      "seo_description": "Hotel check-in benefit checklist for elite members. See what to ask for and what was received on documented stays. Works offline.",
       "category": "travel",
       "ios_id": "6775186859",
       "android_id": "com.globalistnotes.mobile",
       "privacy_url": "https://globalistnotes.com/privacy",
       "deletion_url": "https://globalistnotes.com/privacy",
       "site": "https://globalistnotes.com",
-      "description": "Globalist Notes helps travelers understand what to expect before booking a Hyatt hotel, choosing a premium room, or paying for lounge access. Built from real stays through a Globalist perspective, it documents suite upgrades, lounge food and hours, breakfast, resort fees, parking, pools, and practical stay notes, with photos and videos.",
+      "description": "Globalist Notes is a check-in companion for hotel elite members. Pick the hotel you are staying at and the app builds a checklist of the benefits to ask for at the front desk, with what was actually received there on documented stays. Globalist Notes is an independent app. It is not affiliated with, endorsed by, or sponsored by Hyatt Hotels Corporation, and it does not connect to any hotel account.",
       "highlights": [
-        "Suite upgrades and lounge details from real stays",
-        "Breakfast, resort fee, parking, and pool notes",
-        "Save hotels and compare before you book"
+        "A short list of what to ask for: room or suite upgrade, club lounge, breakfast, late checkout, parking and resort fee waivers",
+        "Mark each benefit as received, not received, or skipped",
+        "Compare up to three hotels, differences first"
       ],
       "ai": "Multimodal AI",
       "ai_story": "A multimodal AI content pipeline describes stay photos and videos, indexes every hotel note for semantic search, and applies LLM trust & safety to community comments."

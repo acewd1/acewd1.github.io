@@ -55,8 +55,8 @@ Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s 
   - [한국어](https://dnnr.us/ko/apps/vibin): 애착 유형과 소통 방식 테스트
 - [RemoveVoice](https://dnnr.us/apps/removevoice): Mute the voices in a video. Keep the waves, wind, and birdsong. AI: On-device neural source separation and voice activity detection isolate speech from ambience in real video audio, entirely on the phone, with no server and no uploads.
   - [한국어](https://dnnr.us/ko/apps/removevoice): 동영상에서 말소리만 줄이기
-- [Globalist Notes](https://dnnr.us/apps/globalist-notes): Real Hyatt stays, documented: suites, lounges, breakfast, and fees. AI: A multimodal AI content pipeline describes stay photos and videos, indexes every hotel note for semantic search, and applies LLM trust & safety to community comments.
-  - [한국어](https://dnnr.us/ko/apps/globalist-notes): 하얏트 호텔 숙박 후기와 혜택 확인
+- [Globalist Notes](https://dnnr.us/apps/globalist-notes): Hotel check-in benefit checklist for elite members. Works offline. AI: A multimodal AI content pipeline describes stay photos and videos, indexes every hotel note for semantic search, and applies LLM trust & safety to community comments.
+  - [한국어](https://dnnr.us/ko/apps/globalist-notes): 엘리트 회원을 위한 호텔 체크인 혜택 체크리스트
 - [Godsip](https://dnnr.us/apps/godsip): Greek gods and myths behind brand, film and game names. Word origins and a quiz.
   - [한국어](https://dnnr.us/ko/apps/godsip): 브랜드와 단어에 숨은 그리스 로마 신화
 - [Snappy](https://dnnr.us/apps/snappy): The camera that is already recording. Stop after the moment, then pick the frame.
