@@ -435,13 +435,14 @@ PROOFS = [
 ]
 
 ORG_LD = {
-    "@context": "https://schema.org", "@type": "Organization", "name": "DNNR Tech", "url": SITE,
+    "@context": "https://schema.org", "@type": "Organization", "name": "DNNR Tech", "alternateName": "DNNR AI", "url": SITE,
     "logo": f"{SITE}/static/icon-512.png", "slogan": "Daily Needs, Naturally Refined",
-    "description": "San Jose-based technology company building AI-powered products and providing startup product, mobile, and AI consulting.",
+    "description": "Applied AI company in San Jose, California (Silicon Valley) that builds and operates its own AI-powered products across iOS, Android, and the web, and builds AI products with startups.",
     "address": {"@type": "PostalAddress", "addressLocality": "San Jose", "addressRegion": "CA", "addressCountry": "US"},
     "knowsAbout": ["Artificial intelligence", "Large language models", "Computer vision", "iOS app development", "Android app development", "Backend development", "MVP development"],
     "sameAs": ["https://www.linkedin.com/company/dnnr-us/", "https://apps.apple.com/developer/id1668952055",
-               "https://play.google.com/store/apps/dev?id=6001862912587595419"],
+               "https://play.google.com/store/apps/dev?id=6001862912587595419",
+               "https://www.facebook.com/profile.php?id=61578940985603"],
 }
 
 
@@ -983,9 +984,9 @@ def page_app_detail(a, lang="en"):
 
 def llms_txt(full=False):
     L = ["# DNNR Tech", "",
-         "> DNNR Tech is a technology company based in San Jose, California (Silicon Valley). It builds AI-powered consumer apps "
-         "for iOS and Android and provides startup consulting: AI product and MVP development, mobile app development, and AI "
-         "integration advisory. Motto: \"Daily Needs, Naturally Refined.\"", "",
+         "> DNNR Tech (also known as DNNR AI, its LinkedIn page name) is an applied AI company based in San Jose, California "
+         "(Silicon Valley). It builds and operates its own AI-powered products across iOS, Android, and the web, and builds AI "
+         "products with startups: AI product and MVP development, mobile app development, and AI integration advisory. Motto: \"Daily Needs, Naturally Refined.\"", "",
          "Contact: hello@dnnr.us or the form at https://dnnr.us/contact. See each app’s store listing for availability and optional purchases.", ""]
     L += ["## Company", "",
           f"- [Home]({SITE}/): What DNNR Tech does — AI products and startup consulting.",
