@@ -696,7 +696,6 @@ def page_apps():
     <h1>Our apps</h1>
     <p class="lead">AI-powered products we design, build, and operate ourselves, from multimodal and generative AI to privacy-first on-device intelligence. Available on the App Store and Google Play.</p>
     <div class="stores" style="margin-top:24px">
-      <a href="/ko/apps" class="btn btn-ghost btn-sm" lang="ko" hreflang="ko">한국어</a>
       <a class="btn btn-ghost btn-sm" href="/ios">{APPLE}App Store</a>
       <a class="btn btn-ghost btn-sm" href="/android">{PLAY}Google Play</a>
     </div>
@@ -825,6 +824,7 @@ def shot_height(slug, i):
 SEARCH = json.loads((SRC / "app_search.json").read_text())
 
 
+# No visible link from English pages to /ko (owner, 2027-01-01): the Korean pages stay live and are found by URL or search.
 def alternates(path):
     return "\n".join(f'<link rel="alternate" hreflang="{lang}" href="{SITE}{prefix}{path}">'
                      for lang, prefix in (("en", ""), ("ko", "/ko"), ("x-default", "")))
@@ -943,7 +943,7 @@ def page_app_detail(a, lang="en"):
     body = f"""
 <div class="container">
   <div class="doc-hero detail-hero">
-    {crumbs(trail)}<a href="/ko{path}" lang="ko" hreflang="ko">한국어</a>
+    {crumbs(trail)}
     <div class="app-hero">
       <img class="app-hero-icon" src="/static/apps/{a['slug']}.png" alt="{e(a['name'])} app icon" width="112" height="112">
       <div>
