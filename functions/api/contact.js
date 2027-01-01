@@ -7,9 +7,10 @@
 //   TELEGRAM_CHAT_ID    – chat id of the "DNNR Website Inquiries" group
 //   QA_FEEDBACK_WEBHOOK_URL – Slack #qa-feedback incoming webhook (optional; unset = Telegram only)
 //
-// Slack copy: no name or company, email and phone masked (shared rule in ../_lib/qa_relay_core.ts,
-// copied as is from tools/qa/telegram/server). It runs after the Telegram send and never changes
-// the visitor's response. The full address for replying is in the Telegram message with the same id.
+// Slack copy: no name, company or email address; emails and phones inside the message are masked
+// (../_lib/qa_relay_core.ts). Privacy and deletion requests send the id and topic only, never the text.
+// It runs after the Telegram send and never changes the visitor's response. The Telegram message
+// carries the same id and the full address for replying.
 //
 // Cost: only /api/* invokes Functions (see /_routes.json); static pages stay free.
 // Abuse guards: honeypot, minimum fill time, per-IP rate limit (Cache API, per colo),
@@ -19,6 +20,8 @@ import { relayFeedbackToQa } from '../_lib/qa_relay_core.ts';
 
 const ALLOWED_ORIGINS = new Set(['https://dnnr.us', 'https://www.dnnr.us', 'https://dnnr.mrsap.com']);
 const TOPICS = new Set(['Consulting inquiry', 'Partnership', 'App support', 'Privacy request', 'Data deletion request', 'Other']);
+const PRIVATE_TOPICS = new Set(['Privacy request', 'Data deletion request']);
+const PRIVATE_SOURCES = new Set(['delete_page', 'support_deletion', 'privacy_page']);
 const RATE_LIMIT = { max: 5, windowSec: 600 };
 const LIMITS = { name: 100, email: 200, company: 120, message: 4000, button: 80, page: 200, source: 60, host: 60 };
 
@@ -88,6 +91,30 @@ async function rateLimited(ip) {
   if (count >= RATE_LIMIT.max) return true;
   await cache.put(key, new Response(String(count + 1), { headers: { 'Cache-Control': `max-age=${RATE_LIMIT.windowSec}` } }));
   return false;
+}
+
+async function relayToSlack(env, id, f) {
+  const isPrivate = PRIVATE_TOPICS.has(f.topic) || PRIVATE_SOURCES.has(f.source);
+  const message = isPrivate
+    ? `Topic: ${f.topic}\n(privacy or deletion request: text is in Telegram only)`
+    : `Topic: ${f.topic}\n\n${f.message}`;
+  let status;
+  try {
+    status = await relayFeedbackToQa({
+      app: 'website', name: 'dnnr.us inquiry', id, message,
+      meta: { source: f.source, route: (f.page || '/').split(/[?#]/)[0], platform: 'web' },
+    }, env.QA_FEEDBACK_WEBHOOK_URL);
+  } catch (error) {
+    status = (error && error.message) || 'failed';
+  }
+  if (status === 'sent' || status === 'unconfigured') return;
+  console.warn(`qa_relay_failed ${id} ${status}`);
+  // Say so in the Telegram group, so a missed Slack copy is never silent.
+  await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/sendMessage`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, text: `Slack copy failed: ${id}` }),
+  }).catch(() => null);
 }
 
 export async function onRequestOptions({ request }) {
@@ -171,20 +198,11 @@ export async function onRequestPost({ request, env, waitUntil }) {
     return json(request, 502, { ok: false, error: "We couldn't send your message right now. Please try again, or email hello@dnnr.us." });
   }
 
-  const message = [
-    `Topic: ${f.topic}`,
-    `Reply to: ${f.email} (full address in Telegram, ${id})`,
-    '',
-    f.message,
-  ].join('\n');
-  waitUntil(
-    relayFeedbackToQa(
-      { app: 'website', name: 'dnnr.us inquiry', id, message, meta: { source: f.source, route: f.page || '/', platform: 'web' } },
-      env.QA_FEEDBACK_WEBHOOK_URL,
-    )
-      .then((status) => { if (status !== 'sent') console.warn(`qa_relay ${id} ${status}`); })
-      .catch((error) => console.warn(`qa_relay_failed ${id} ${error && error.message}`)),
-  );
+  try {
+    waitUntil(relayToSlack(env, id, f));
+  } catch (error) {
+    console.warn(`qa_relay_failed ${id} ${error && error.name}`);
+  }
   return json(request, 200, { ok: true });
 }
 
