@@ -1,13 +1,21 @@
 // Cloudflare Pages Function: POST /api/contact
-// Validates a website inquiry and relays it to the DNNR Telegram inquiries group.
+// Validates a website inquiry, relays it to the DNNR Telegram inquiries group, and sends a
+// masked copy to Slack #qa-feedback (tag qa:website:web-<id>) so the qa session can review it.
 //
 // Secrets (Pages project → Settings → Variables, or `wrangler pages secret put`):
 //   TELEGRAM_BOT_TOKEN  – @dnnr_user_feedback_bot token
 //   TELEGRAM_CHAT_ID    – chat id of the "DNNR Website Inquiries" group
+//   QA_FEEDBACK_WEBHOOK_URL – Slack #qa-feedback incoming webhook (optional; unset = Telegram only)
+//
+// Slack copy: no name or company, email and phone masked (shared rule in ../_lib/qa_relay_core.ts,
+// copied as is from tools/qa/telegram/server). It runs after the Telegram send and never changes
+// the visitor's response. The full address for replying is in the Telegram message with the same id.
 //
 // Cost: only /api/* invokes Functions (see /_routes.json); static pages stay free.
 // Abuse guards: honeypot, minimum fill time, per-IP rate limit (Cache API, per colo),
 // field length caps, email syntax + DNS (MX/A) check.
+
+import { relayFeedbackToQa } from '../_lib/qa_relay_core.ts';
 
 const ALLOWED_ORIGINS = new Set(['https://dnnr.us', 'https://www.dnnr.us', 'https://dnnr.mrsap.com']);
 const TOPICS = new Set(['Consulting inquiry', 'Partnership', 'App support', 'Privacy request', 'Data deletion request', 'Other']);
@@ -86,7 +94,7 @@ export async function onRequestOptions({ request }) {
   return new Response(null, { status: 204, headers: corsHeaders(request) });
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   if (!env.TELEGRAM_BOT_TOKEN || !env.TELEGRAM_CHAT_ID) {
     return json(request, 503, { ok: false, error: 'Contact is temporarily unavailable. Please email hello@dnnr.us.' });
   }
@@ -133,6 +141,7 @@ export async function onRequestPost({ request, env }) {
   const pt = now.toLocaleString('en-US', { timeZone: 'America/Los_Angeles', dateStyle: 'medium', timeStyle: 'short' });
   const where = [cf.city, cf.region, cf.country].filter(Boolean).join(', ');
   const sourceLabel = SOURCE_LABELS[f.source] || f.source;
+  const id = `web-${crypto.randomUUID().replace(/-/g, '').slice(0, 16)}`;
 
   const text = [
     `🌐 <b>New inquiry · dnnr.us</b>`,
@@ -149,6 +158,7 @@ export async function onRequestPost({ request, env }) {
     esc(f.message),
     ``,
     `<i>${esc(pt)} PT${where ? ` · ${esc(where)}` : ''}</i>`,
+    `<code>${id}</code>`,
   ].filter((l) => l !== null).join('\n');
 
   const tg = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/sendMessage`, {
@@ -160,6 +170,21 @@ export async function onRequestPost({ request, env }) {
   if (!tg || !tg.ok) {
     return json(request, 502, { ok: false, error: "We couldn't send your message right now. Please try again, or email hello@dnnr.us." });
   }
+
+  const message = [
+    `Topic: ${f.topic}`,
+    `Reply to: ${f.email} (full address in Telegram, ${id})`,
+    '',
+    f.message,
+  ].join('\n');
+  waitUntil(
+    relayFeedbackToQa(
+      { app: 'website', name: 'dnnr.us inquiry', id, message, meta: { source: f.source, route: f.page || '/', platform: 'web' } },
+      env.QA_FEEDBACK_WEBHOOK_URL,
+    )
+      .then((status) => { if (status !== 'sent') console.warn(`qa_relay ${id} ${status}`); })
+      .catch((error) => console.warn(`qa_relay_failed ${id} ${error && error.message}`)),
+  );
   return json(request, 200, { ok: true });
 }
 
